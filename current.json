@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 09:17",
+  "updated": "2026-11-29 11:38",
   "days": [
     {
       "date": "2026-11-29",
@@ -8,9 +8,9 @@
           "skupina": "MS-U20ZA",
           "cas": "10:00",
           "cislo": "(57)",
-          "tymy": "TJ Sokol Vratimov - TJ Hlučín LIVE",
-          "stav": "-",
-          "badge": "",
+          "tymy": "TJ Sokol Vratimov - TJ Hlučín",
+          "stav": "1:3 (-20,-20,20,-19)",
+          "badge": "PLAY",
           "href": "https://ezapis.cvf.cz/online/view.php?match=937035"
         },
         {
