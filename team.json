@@ -18569,16 +18569,7 @@
                 "guestId": 93857,
                 "guestName": "TJ Ostrava \"A\"",
                 "guestPosition": 3,
-                "hallResponse": {
-                  "hallDetail": {
-                    "name": "ZŠ Jiřího z Poděbrad Frýdek-Místek"
-                  },
-                  "id": 501,
-                  "sportsFieldDetail": null,
-                  "target": "hall",
-                  "type": "green",
-                  "value": "ZŠ Jiřího z Poděbrad Frýdek-Místek - Jiřího z Poděbrad 3109 Frýdek-Místek - Frýdek"
-                },
+                "hallResponse": null,
                 "homeId": 93693,
                 "homeName": "TJ Sokol F-M \"A\"",
                 "homePosition": 1,
@@ -18595,16 +18586,7 @@
                 "guestId": 92922,
                 "guestName": "VKB Frýdlant n. O.",
                 "guestPosition": 4,
-                "hallResponse": {
-                  "hallDetail": {
-                    "name": "Sokolovna"
-                  },
-                  "id": 410,
-                  "sportsFieldDetail": null,
-                  "target": "hall",
-                  "type": "green",
-                  "value": "Sokolovna - Sokolská 290 Vratimov"
-                },
+                "hallResponse": null,
                 "homeId": 92498,
                 "homeName": "TJ Sokol Vratimov",
                 "homePosition": 2,
@@ -18621,16 +18603,7 @@
                 "guestId": 93673,
                 "guestName": "VO Slezská Orlice",
                 "guestPosition": 5,
-                "hallResponse": {
-                  "hallDetail": {
-                    "name": "Hala míčových sportů"
-                  },
-                  "id": 41,
-                  "sportsFieldDetail": null,
-                  "target": "hall",
-                  "type": "green",
-                  "value": "Hala míčových sportů - Varenská 3098 Ostrava - Moravská Ostrava"
-                },
+                "hallResponse": null,
                 "homeId": 93857,
                 "homeName": "TJ Ostrava \"A\"",
                 "homePosition": 3,
@@ -18647,16 +18620,7 @@
                 "guestId": 92922,
                 "guestName": "VKB Frýdlant n. O.",
                 "guestPosition": 4,
-                "hallResponse": {
-                  "hallDetail": {
-                    "name": "ZŠ Jiřího z Poděbrad Frýdek-Místek"
-                  },
-                  "id": 501,
-                  "sportsFieldDetail": null,
-                  "target": "hall",
-                  "type": "green",
-                  "value": "ZŠ Jiřího z Poděbrad Frýdek-Místek - Jiřího z Poděbrad 3109 Frýdek-Místek - Frýdek"
-                },
+                "hallResponse": null,
                 "homeId": 93693,
                 "homeName": "TJ Sokol F-M \"A\"",
                 "homePosition": 1,
@@ -18673,16 +18637,7 @@
                 "guestId": 93673,
                 "guestName": "VO Slezská Orlice",
                 "guestPosition": 5,
-                "hallResponse": {
-                  "hallDetail": {
-                    "name": "Sokolovna"
-                  },
-                  "id": 410,
-                  "sportsFieldDetail": null,
-                  "target": "hall",
-                  "type": "green",
-                  "value": "Sokolovna - Sokolská 290 Vratimov"
-                },
+                "hallResponse": null,
                 "homeId": 92498,
                 "homeName": "TJ Sokol Vratimov",
                 "homePosition": 2,
@@ -18699,16 +18654,7 @@
                 "guestId": 92922,
                 "guestName": "VKB Frýdlant n. O.",
                 "guestPosition": 4,
-                "hallResponse": {
-                  "hallDetail": {
-                    "name": "Hala míčových sportů"
-                  },
-                  "id": 41,
-                  "sportsFieldDetail": null,
-                  "target": "hall",
-                  "type": "green",
-                  "value": "Hala míčových sportů - Varenská 3098 Ostrava - Moravská Ostrava"
-                },
+                "hallResponse": null,
                 "homeId": 93857,
                 "homeName": "TJ Ostrava \"A\"",
                 "homePosition": 3,
@@ -18725,16 +18671,7 @@
                 "guestId": 93673,
                 "guestName": "VO Slezská Orlice",
                 "guestPosition": 5,
-                "hallResponse": {
-                  "hallDetail": {
-                    "name": "ZŠ Jiřího z Poděbrad Frýdek-Místek"
-                  },
-                  "id": 501,
-                  "sportsFieldDetail": null,
-                  "target": "hall",
-                  "type": "green",
-                  "value": "ZŠ Jiřího z Poděbrad Frýdek-Místek - Jiřího z Poděbrad 3109 Frýdek-Místek - Frýdek"
-                },
+                "hallResponse": null,
                 "homeId": 93693,
                 "homeName": "TJ Sokol F-M \"A\"",
                 "homePosition": 1,
@@ -18751,16 +18688,7 @@
                 "guestId": 93857,
                 "guestName": "TJ Ostrava \"A\"",
                 "guestPosition": 3,
-                "hallResponse": {
-                  "hallDetail": {
-                    "name": "Sokolovna"
-                  },
-                  "id": 410,
-                  "sportsFieldDetail": null,
-                  "target": "hall",
-                  "type": "green",
-                  "value": "Sokolovna - Sokolská 290 Vratimov"
-                },
+                "hallResponse": null,
                 "homeId": 92498,
                 "homeName": "TJ Sokol Vratimov",
                 "homePosition": 2,
@@ -18777,16 +18705,7 @@
                 "guestId": 93673,
                 "guestName": "VO Slezská Orlice",
                 "guestPosition": 5,
-                "hallResponse": {
-                  "hallDetail": {
-                    "name": "Sokolovna"
-                  },
-                  "id": 114,
-                  "sportsFieldDetail": null,
-                  "target": "hall",
-                  "type": "green",
-                  "value": "Sokolovna - Hlavní 401 Frýdlant nad Ostravicí - Frýdlant"
-                },
+                "hallResponse": null,
                 "homeId": 92922,
                 "homeName": "VKB Frýdlant n. O.",
                 "homePosition": 4,
@@ -18803,16 +18722,7 @@
                 "guestId": 92498,
                 "guestName": "TJ Sokol Vratimov",
                 "guestPosition": 2,
-                "hallResponse": {
-                  "hallDetail": {
-                    "name": "ZŠ Jiřího z Poděbrad Frýdek-Místek"
-                  },
-                  "id": 501,
-                  "sportsFieldDetail": null,
-                  "target": "hall",
-                  "type": "green",
-                  "value": "ZŠ Jiřího z Poděbrad Frýdek-Místek - Jiřího z Poděbrad 3109 Frýdek-Místek - Frýdek"
-                },
+                "hallResponse": null,
                 "homeId": 93693,
                 "homeName": "TJ Sokol F-M \"A\"",
                 "homePosition": 1,
@@ -18826,7 +18736,7 @@
                 "withinRange": true
               }
             ],
-            "showHallColumn": true
+            "showHallColumn": false
           },
           "scoreboard": {
             "columns": [
@@ -19261,5 +19171,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-11-29T14:12+01:00"
+  "updated": "2026-12-01T08:01+01:00"
 }
