@@ -14175,7 +14175,7 @@
                 "matchId": 943035,
                 "matchStart": "2026-12-02T18:50:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "3:0 (9,5,12)",
                 "round": 8,
                 "shortNote": "",
                 "withinRange": true
@@ -15379,6 +15379,56 @@
                   },
                   {
                     "column": 1,
+                    "value": "Tělovýchovná jednota Hlučín, z.s."
+                  },
+                  {
+                    "column": 2,
+                    "value": "7"
+                  },
+                  {
+                    "column": 3,
+                    "value": "4"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "2"
+                  },
+                  {
+                    "column": 6,
+                    "value": "1"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "17:9"
+                  },
+                  {
+                    "column": 9,
+                    "value": "565:467"
+                  },
+                  {
+                    "column": 10,
+                    "value": "14"
+                  }
+                ],
+                "error": null,
+                "teamId": 94441
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "4."
+                  },
+                  {
+                    "column": 1,
                     "value": "VK Polanka nad Odrou, z.s."
                   },
                   {
@@ -15420,56 +15470,6 @@
                 ],
                 "error": null,
                 "teamId": 94436
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "4."
-                  },
-                  {
-                    "column": 1,
-                    "value": "Tělovýchovná jednota Hlučín, z.s."
-                  },
-                  {
-                    "column": 2,
-                    "value": "6"
-                  },
-                  {
-                    "column": 3,
-                    "value": "3"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "2"
-                  },
-                  {
-                    "column": 6,
-                    "value": "1"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "14:9"
-                  },
-                  {
-                    "column": 9,
-                    "value": "490:441"
-                  },
-                  {
-                    "column": 10,
-                    "value": "11"
-                  }
-                ],
-                "error": null,
-                "teamId": 94441
               },
               {
                 "cells": [
@@ -15683,7 +15683,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "7"
+                    "value": "8"
                   },
                   {
                     "column": 3,
@@ -15699,7 +15699,7 @@
                   },
                   {
                     "column": 6,
-                    "value": "6"
+                    "value": "7"
                   },
                   {
                     "column": 7,
@@ -15707,11 +15707,11 @@
                   },
                   {
                     "column": 8,
-                    "value": "4:21"
+                    "value": "4:24"
                   },
                   {
                     "column": 9,
-                    "value": "397:598"
+                    "value": "423:673"
                   },
                   {
                     "column": 10,
@@ -19171,5 +19171,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-02T19:26+01:00"
+  "updated": "2026-12-02T19:58+01:00"
 }
