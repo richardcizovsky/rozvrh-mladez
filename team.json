@@ -14123,7 +14123,7 @@
                 "matchId": 943033,
                 "matchStart": "2026-12-02T20:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "0:3 (-14,-22,-11)",
                 "round": 8,
                 "shortNote": "",
                 "withinRange": true
@@ -15429,6 +15429,56 @@
                   },
                   {
                     "column": 1,
+                    "value": "TJ Sokol Svinov B"
+                  },
+                  {
+                    "column": 2,
+                    "value": "7"
+                  },
+                  {
+                    "column": 3,
+                    "value": "3"
+                  },
+                  {
+                    "column": 4,
+                    "value": "1"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "3"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "14:11"
+                  },
+                  {
+                    "column": 9,
+                    "value": "537:495"
+                  },
+                  {
+                    "column": 10,
+                    "value": "11"
+                  }
+                ],
+                "error": null,
+                "teamId": 94444
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "5."
+                  },
+                  {
+                    "column": 1,
                     "value": "VK Polanka nad Odrou, z.s."
                   },
                   {
@@ -15475,7 +15525,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "5."
+                    "value": "6."
                   },
                   {
                     "column": 1,
@@ -15520,56 +15570,6 @@
                 ],
                 "error": null,
                 "teamId": 94433
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "6."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Sokol Svinov B"
-                  },
-                  {
-                    "column": 2,
-                    "value": "6"
-                  },
-                  {
-                    "column": 3,
-                    "value": "2"
-                  },
-                  {
-                    "column": 4,
-                    "value": "1"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "3"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "11:11"
-                  },
-                  {
-                    "column": 9,
-                    "value": "462:448"
-                  },
-                  {
-                    "column": 10,
-                    "value": "8"
-                  }
-                ],
-                "error": null,
-                "teamId": 94444
               },
               {
                 "cells": [
@@ -15633,7 +15633,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "5"
+                    "value": "6"
                   },
                   {
                     "column": 3,
@@ -15649,7 +15649,7 @@
                   },
                   {
                     "column": 6,
-                    "value": "4"
+                    "value": "5"
                   },
                   {
                     "column": 7,
@@ -15657,11 +15657,11 @@
                   },
                   {
                     "column": 8,
-                    "value": "5:13"
+                    "value": "5:16"
                   },
                   {
                     "column": 9,
-                    "value": "364:412"
+                    "value": "411:487"
                   },
                   {
                     "column": 10,
@@ -19171,5 +19171,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-02T19:58+01:00"
+  "updated": "2026-12-02T21:02+01:00"
 }
