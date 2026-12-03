@@ -1,10 +1,6 @@
 {
-  "updated": "2026-12-03 00:01",
+  "updated": "2026-12-04 00:07",
   "days": [
-    {
-      "date": "2026-12-03",
-      "matches": []
-    },
     {
       "date": "2026-12-04",
       "matches": []
@@ -110,6 +106,65 @@
     {
       "date": "2026-12-11",
       "matches": []
+    },
+    {
+      "date": "2026-12-12",
+      "matches": [
+        {
+          "skupina": "MS-U14Z-T3A",
+          "cas": "09:00",
+          "cislo": "(2)",
+          "tymy": "TJ Sokol Vratimov - VKB Frýdlant n. O.",
+          "stav": "-",
+          "badge": "",
+          "href": "https://ezapis.cvf.cz/online/view.php?match=959894"
+        },
+        {
+          "skupina": "MS-U14Z-T3A",
+          "cas": "12:00",
+          "cislo": "(5)",
+          "tymy": "TJ Sokol Vratimov - VO Slezská Orlice",
+          "stav": "-",
+          "badge": "",
+          "href": "https://ezapis.cvf.cz/online/view.php?match=959897"
+        },
+        {
+          "skupina": "MS-U14Z-T3A",
+          "cas": "13:30",
+          "cislo": "(8)",
+          "tymy": "TJ Sokol Vratimov - TJ Ostrava \"A\"",
+          "stav": "-",
+          "badge": "",
+          "href": "https://ezapis.cvf.cz/online/view.php?match=959900"
+        },
+        {
+          "skupina": "MS-U14Z-T3A",
+          "cas": "15:00",
+          "cislo": "(10)",
+          "tymy": "TJ Sokol F-M \"A\" - TJ Sokol Vratimov",
+          "stav": "-",
+          "badge": "",
+          "href": "https://ezapis.cvf.cz/online/view.php?match=959902"
+        },
+        {
+          "skupina": "MS-U18ZA",
+          "cas": "10:00",
+          "cislo": "(76)",
+          "tymy": "TJ Odry - TJ Sokol Vratimov",
+          "stav": "-",
+          "badge": "",
+          "href": "https://ezapis.cvf.cz/online/view.php?match=936604"
+        },
+        {
+          "skupina": "MS-U18ZA",
+          "cas": "14:00",
+          "cislo": "(80)",
+          "tymy": "TJ Odry - TJ Sokol Vratimov",
+          "stav": "-",
+          "badge": "",
+          "href": "https://ezapis.cvf.cz/online/view.php?match=936608"
+        }
+      ]
     }
   ],
   "past_days": [
