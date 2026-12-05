@@ -1853,7 +1853,7 @@
                 "matchId": 936598,
                 "matchStart": "2026-12-05T14:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "1:3 (-15,-24,16,-13)",
                 "round": 18,
                 "shortNote": "",
                 "withinRange": true
@@ -1879,7 +1879,7 @@
                 "matchId": 936599,
                 "matchStart": "2026-12-05T13:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "2:3 (-14,17,23,-19,-9)",
                 "round": 18,
                 "shortNote": "",
                 "withinRange": true
@@ -3047,6 +3047,56 @@
                   },
                   {
                     "column": 1,
+                    "value": "Sportovní volejbalový klub Nový Jičín"
+                  },
+                  {
+                    "column": 2,
+                    "value": "18"
+                  },
+                  {
+                    "column": 3,
+                    "value": "11"
+                  },
+                  {
+                    "column": 4,
+                    "value": "1"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "6"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "37:24"
+                  },
+                  {
+                    "column": 9,
+                    "value": "1346:1222"
+                  },
+                  {
+                    "column": 10,
+                    "value": "35"
+                  }
+                ],
+                "error": null,
+                "teamId": 94042
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "3."
+                  },
+                  {
+                    "column": 1,
                     "value": "T.J. Sokol Vratimov"
                   },
                   {
@@ -3093,56 +3143,6 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "3."
-                  },
-                  {
-                    "column": 1,
-                    "value": "Sportovní volejbalový klub Nový Jičín"
-                  },
-                  {
-                    "column": 2,
-                    "value": "17"
-                  },
-                  {
-                    "column": 3,
-                    "value": "11"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "6"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "34:22"
-                  },
-                  {
-                    "column": 9,
-                    "value": "1241:1130"
-                  },
-                  {
-                    "column": 10,
-                    "value": "33"
-                  }
-                ],
-                "error": null,
-                "teamId": 94042
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
                     "value": "4."
                   },
                   {
@@ -3151,7 +3151,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "15"
+                    "value": "16"
                   },
                   {
                     "column": 3,
@@ -3163,7 +3163,7 @@
                   },
                   {
                     "column": 5,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 6,
@@ -3175,15 +3175,15 @@
                   },
                   {
                     "column": 8,
-                    "value": "30:27"
+                    "value": "32:30"
                   },
                   {
                     "column": 9,
-                    "value": "1215:1213"
+                    "value": "1307:1318"
                   },
                   {
                     "column": 10,
-                    "value": "24"
+                    "value": "25"
                   }
                 ],
                 "error": null,
@@ -3194,6 +3194,56 @@
                   {
                     "column": 0,
                     "value": "5."
+                  },
+                  {
+                    "column": 1,
+                    "value": "TJ Odry"
+                  },
+                  {
+                    "column": 2,
+                    "value": "16"
+                  },
+                  {
+                    "column": 3,
+                    "value": "3"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "2"
+                  },
+                  {
+                    "column": 6,
+                    "value": "11"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "15:40"
+                  },
+                  {
+                    "column": 9,
+                    "value": "1023:1233"
+                  },
+                  {
+                    "column": 10,
+                    "value": "11"
+                  }
+                ],
+                "error": null,
+                "teamId": 93930
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "6."
                   },
                   {
                     "column": 1,
@@ -3243,7 +3293,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "6."
+                    "value": "7."
                   },
                   {
                     "column": 1,
@@ -3251,7 +3301,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "15"
+                    "value": "16"
                   },
                   {
                     "column": 3,
@@ -3267,7 +3317,7 @@
                   },
                   {
                     "column": 6,
-                    "value": "12"
+                    "value": "13"
                   },
                   {
                     "column": 7,
@@ -3275,11 +3325,11 @@
                   },
                   {
                     "column": 8,
-                    "value": "12:40"
+                    "value": "13:43"
                   },
                   {
                     "column": 9,
-                    "value": "973:1223"
+                    "value": "1050:1315"
                   },
                   {
                     "column": 10,
@@ -3288,56 +3338,6 @@
                 ],
                 "error": null,
                 "teamId": 93694
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "7."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Odry"
-                  },
-                  {
-                    "column": 2,
-                    "value": "15"
-                  },
-                  {
-                    "column": 3,
-                    "value": "2"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "2"
-                  },
-                  {
-                    "column": 6,
-                    "value": "11"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "12:39"
-                  },
-                  {
-                    "column": 9,
-                    "value": "931:1156"
-                  },
-                  {
-                    "column": 10,
-                    "value": "8"
-                  }
-                ],
-                "error": null,
-                "teamId": 93930
               }
             ]
           },
@@ -19241,5 +19241,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-05T11:49+01:00"
+  "updated": "2026-12-05T13:57+01:00"
 }
