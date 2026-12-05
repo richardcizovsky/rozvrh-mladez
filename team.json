@@ -1749,7 +1749,7 @@
                 "matchId": 936594,
                 "matchStart": "2026-12-05T10:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "3:1 (20,22,-10,21)",
                 "round": 17,
                 "shortNote": "",
                 "withinRange": true
@@ -3247,65 +3247,15 @@
                   },
                   {
                     "column": 1,
-                    "value": "TJ Odry"
-                  },
-                  {
-                    "column": 2,
-                    "value": "14"
-                  },
-                  {
-                    "column": 3,
-                    "value": "2"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "2"
-                  },
-                  {
-                    "column": 6,
-                    "value": "10"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "11:36"
-                  },
-                  {
-                    "column": 9,
-                    "value": "843:1071"
-                  },
-                  {
-                    "column": 10,
-                    "value": "8"
-                  }
-                ],
-                "error": null,
-                "teamId": 93930
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "7."
-                  },
-                  {
-                    "column": 1,
                     "value": "Tělocvičná jednota Sokol Frýdek - Místek C"
                   },
                   {
                     "column": 2,
-                    "value": "14"
+                    "value": "15"
                   },
                   {
                     "column": 3,
-                    "value": "1"
+                    "value": "2"
                   },
                   {
                     "column": 4,
@@ -3325,19 +3275,69 @@
                   },
                   {
                     "column": 8,
-                    "value": "9:39"
+                    "value": "12:40"
                   },
                   {
                     "column": 9,
-                    "value": "888:1135"
+                    "value": "973:1223"
                   },
                   {
                     "column": 10,
-                    "value": "5"
+                    "value": "8"
                   }
                 ],
                 "error": null,
                 "teamId": 93694
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "7."
+                  },
+                  {
+                    "column": 1,
+                    "value": "TJ Odry"
+                  },
+                  {
+                    "column": 2,
+                    "value": "15"
+                  },
+                  {
+                    "column": 3,
+                    "value": "2"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "2"
+                  },
+                  {
+                    "column": 6,
+                    "value": "11"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "12:39"
+                  },
+                  {
+                    "column": 9,
+                    "value": "931:1156"
+                  },
+                  {
+                    "column": 10,
+                    "value": "8"
+                  }
+                ],
+                "error": null,
+                "teamId": 93930
               }
             ]
           },
@@ -19241,5 +19241,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-05T11:40+01:00"
+  "updated": "2026-12-05T11:49+01:00"
 }
