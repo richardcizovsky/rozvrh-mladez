@@ -20,6 +20,23 @@
   td.total { font-weight: 700; }
   footer { margin-top: 16px; font-size: .85rem; color: #666; }
   footer a { color: #1f4e8c; }
+  .short { display: none; }
+
+  /* Mobil (iPhone ~390 px) */
+  @media (max-width: 480px) {
+    body { padding: 0; padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+    main { padding: 14px 8px; border-radius: 0; box-shadow: none; }
+    h1 { font-size: 1.15rem; }
+    p.sub { font-size: .8rem; margin-bottom: 10px; }
+    table { font-size: .82rem; }
+    th, td { padding: 6px 3px; }
+    th { font-size: .75rem; }
+    td.team { font-size: .8rem; line-height: 1.25; }
+    td:first-child { color: #555; }
+    .full { display: none; }
+    .short { display: inline; }
+    footer { font-size: .75rem; padding: 0 4px; }
+  }
 </style>
 </head>
 <body>
@@ -32,10 +49,10 @@
         <tr>
           <th>#</th>
           <th class="team">Tým</th>
-          <th>Před 3. kolem</th>
-          <th>3. kolo</th>
-          <th>Body za 3. kolo</th>
-          <th>Celkem</th>
+          <th><span class="full">Před 3. kolem</span><span class="short">Před</span></th>
+          <th><span class="full">3. kolo</span><span class="short">Sk.</span></th>
+          <th><span class="full">Body za 3. kolo</span><span class="short">+3.k</span></th>
+          <th><span class="full">Celkem</span><span class="short">Σ</span></th>
         </tr>
       </thead>
       <tbody>
