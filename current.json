@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 09:46",
+  "updated": "2026-12-06 09:55",
   "days": [
     {
       "date": "2026-12-06",
@@ -9,7 +9,7 @@
           "cas": "09:00",
           "cislo": "(2)",
           "tymy": "VKB Frýdlant n. O. \"A\" - TJ Sokol Vratimov \"A\" LIVE",
-          "stav": "-",
+          "stav": "0:2 (-20,-23)",
           "badge": "",
           "href": "https://ezapis.cvf.cz/online/view.php?match=959968"
         },
@@ -53,7 +53,7 @@
           "skupina": "MS-U16Z-T3F",
           "cas": "10:30",
           "cislo": "(3)",
-          "tymy": "TJ Frenštát p. R. \"B\" - TJ Sokol Vratimov \"B\"",
+          "tymy": "TJ Frenštát p. R. \"B\" - TJ Sokol Vratimov \"B\" LIVE",
           "stav": "-",
           "badge": "",
           "href": "https://ezapis.cvf.cz/online/view.php?match=960013"
