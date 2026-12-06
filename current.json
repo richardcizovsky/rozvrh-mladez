@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 14:36",
+  "updated": "2026-12-06 14:44",
   "days": [
     {
       "date": "2026-12-06",
@@ -35,9 +35,9 @@
           "skupina": "MS-U16Z-T3B",
           "cas": "13:30",
           "cislo": "(8)",
-          "tymy": "TJ Sokol Vratimov \"A\" - VAM Havířov \"A\" LIVE",
+          "tymy": "TJ Sokol Vratimov \"A\" - VAM Havířov \"A\"",
           "stav": "2:1 (-23,14,15)",
-          "badge": "",
+          "badge": "PLAY",
           "href": "https://ezapis.cvf.cz/online/view.php?match=959974"
         },
         {
