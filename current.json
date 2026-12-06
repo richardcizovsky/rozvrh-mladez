@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 08:08",
+  "updated": "2026-12-06 08:17",
   "days": [
     {
       "date": "2026-12-06",
@@ -44,9 +44,9 @@
           "skupina": "MS-U16Z-T3F",
           "cas": "09:00",
           "cislo": "(2)",
-          "tymy": "TJ Hlučín \"C\" - TJ Sokol Vratimov \"B\" LIVE",
+          "tymy": "TJ Hlučín \"C\" - TJ Sokol Vratimov \"B\"",
           "stav": "-",
-          "badge": "",
+          "badge": "PAUSE",
           "href": "https://ezapis.cvf.cz/online/view.php?match=960012"
         },
         {
