@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 11:33",
+  "updated": "2026-12-06 11:42",
   "days": [
     {
       "date": "2026-12-06",
@@ -26,9 +26,9 @@
           "skupina": "MS-U16Z-T3B",
           "cas": "12:00",
           "cislo": "(5)",
-          "tymy": "SVK Nový Jičín \"A\" - TJ Sokol Vratimov \"A\"",
+          "tymy": "SVK Nový Jičín \"A\" - TJ Sokol Vratimov \"A\" LIVE",
           "stav": "-",
-          "badge": "PAUSE",
+          "badge": "",
           "href": "https://ezapis.cvf.cz/online/view.php?match=959971"
         },
         {
