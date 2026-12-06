@@ -10581,7 +10581,7 @@
                 "matchId": 959969,
                 "matchStart": "2026-12-06T10:30:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "2:1 (23,-18,9)",
                 "round": 2,
                 "shortNote": "",
                 "withinRange": true
@@ -10605,7 +10605,7 @@
                 "matchId": 959970,
                 "matchStart": "2026-12-06T10:30:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "2:0 (21,19)",
                 "round": 2,
                 "shortNote": "",
                 "withinRange": true
@@ -10817,7 +10817,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "1"
+                    "value": "2"
                   },
                   {
                     "column": 3,
@@ -10825,7 +10825,7 @@
                   },
                   {
                     "column": 4,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 5,
@@ -10841,15 +10841,15 @@
                   },
                   {
                     "column": 8,
-                    "value": "2:0"
+                    "value": "4:1"
                   },
                   {
                     "column": 9,
-                    "value": "50:43"
+                    "value": "108:100"
                   },
                   {
                     "column": 10,
-                    "value": "3"
+                    "value": "5"
                   }
                 ],
                 "error": null,
@@ -10867,7 +10867,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "1"
+                    "value": "2"
                   },
                   {
                     "column": 3,
@@ -10879,7 +10879,7 @@
                   },
                   {
                     "column": 5,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 6,
@@ -10891,15 +10891,15 @@
                   },
                   {
                     "column": 8,
-                    "value": "2:0"
+                    "value": "3:2"
                   },
                   {
                     "column": 9,
-                    "value": "50:45"
+                    "value": "107:103"
                   },
                   {
                     "column": 10,
-                    "value": "3"
+                    "value": "4"
                   }
                 ],
                 "error": null,
@@ -10917,11 +10917,11 @@
                   },
                   {
                     "column": 2,
-                    "value": "1"
+                    "value": "2"
                   },
                   {
                     "column": 3,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 4,
@@ -10941,15 +10941,15 @@
                   },
                   {
                     "column": 8,
-                    "value": "0:2"
+                    "value": "2:2"
                   },
                   {
                     "column": 9,
-                    "value": "45:50"
+                    "value": "95:90"
                   },
                   {
                     "column": 10,
-                    "value": "0"
+                    "value": "3"
                   }
                 ],
                 "error": null,
@@ -11017,7 +11017,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 3,
@@ -11033,7 +11033,7 @@
                   },
                   {
                     "column": 6,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 7,
@@ -11041,11 +11041,11 @@
                   },
                   {
                     "column": 8,
-                    "value": "0:0"
+                    "value": "0:2"
                   },
                   {
                     "column": 9,
-                    "value": "0:0"
+                    "value": "40:50"
                   },
                   {
                     "column": 10,
@@ -19241,5 +19241,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-06T11:09+01:00"
+  "updated": "2026-12-06T11:36+01:00"
 }
