@@ -10629,7 +10629,7 @@
                 "matchId": 959971,
                 "matchStart": "2026-12-06T12:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "2:0 (23,24)",
                 "round": 3,
                 "shortNote": "",
                 "withinRange": true
@@ -10867,7 +10867,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -10883,7 +10883,7 @@
                   },
                   {
                     "column": 6,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 7,
@@ -10891,11 +10891,11 @@
                   },
                   {
                     "column": 8,
-                    "value": "4:1"
+                    "value": "4:3"
                   },
                   {
                     "column": 9,
-                    "value": "108:100"
+                    "value": "155:151"
                   },
                   {
                     "column": 10,
@@ -10963,6 +10963,56 @@
                   },
                   {
                     "column": 1,
+                    "value": "SVK Nový Jičín, z.s. \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "2"
+                  },
+                  {
+                    "column": 3,
+                    "value": "1"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "1"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "2:2"
+                  },
+                  {
+                    "column": 9,
+                    "value": "91:97"
+                  },
+                  {
+                    "column": 10,
+                    "value": "3"
+                  }
+                ],
+                "error": null,
+                "teamId": 94045
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "5."
+                  },
+                  {
+                    "column": 1,
                     "value": "Vk Beskydy Frýdlant n. O. \"A\""
                   },
                   {
@@ -11004,56 +11054,6 @@
                 ],
                 "error": null,
                 "teamId": 92923
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "5."
-                  },
-                  {
-                    "column": 1,
-                    "value": "SVK Nový Jičín, z.s. \"A\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "1"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "1"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:2"
-                  },
-                  {
-                    "column": 9,
-                    "value": "40:50"
-                  },
-                  {
-                    "column": 10,
-                    "value": "0"
-                  }
-                ],
-                "error": null,
-                "teamId": 94045
               }
             ]
           },
@@ -19241,5 +19241,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-06T12:51+01:00"
+  "updated": "2026-12-06T13:00+01:00"
 }
