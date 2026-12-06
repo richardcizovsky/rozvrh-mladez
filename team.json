@@ -6782,7 +6782,7 @@
                 "matchId": 960016,
                 "matchStart": "2026-12-06T12:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "2:0 (11,21)",
                 "round": 3,
                 "shortNote": "",
                 "withinRange": true
@@ -6846,19 +6846,19 @@
                   },
                   {
                     "column": 1,
-                    "value": "Sportovní akademie Ostrava, z.s."
+                    "value": "T.J. Sokol Vratimov \"B\""
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
-                    "value": "1"
+                    "value": "2"
                   },
                   {
                     "column": 4,
-                    "value": "1"
+                    "value": "0"
                   },
                   {
                     "column": 5,
@@ -6866,7 +6866,7 @@
                   },
                   {
                     "column": 6,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 7,
@@ -6874,19 +6874,19 @@
                   },
                   {
                     "column": 8,
-                    "value": "4:1"
+                    "value": "4:2"
                   },
                   {
                     "column": 9,
-                    "value": "111:97"
+                    "value": "138:109"
                   },
                   {
                     "column": 10,
-                    "value": "5"
+                    "value": "6"
                   }
                 ],
                 "error": null,
-                "teamId": 94074
+                "teamId": 92491
               },
               {
                 "cells": [
@@ -6896,11 +6896,11 @@
                   },
                   {
                     "column": 1,
-                    "value": "T.J. Sokol Vratimov \"B\""
+                    "value": "Sportovní akademie Ostrava, z.s."
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -6908,7 +6908,7 @@
                   },
                   {
                     "column": 4,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 5,
@@ -6924,19 +6924,19 @@
                   },
                   {
                     "column": 8,
-                    "value": "2:2"
+                    "value": "4:3"
                   },
                   {
                     "column": 9,
-                    "value": "88:77"
+                    "value": "143:147"
                   },
                   {
                     "column": 10,
-                    "value": "3"
+                    "value": "5"
                   }
                 ],
                 "error": null,
-                "teamId": 92491
+                "teamId": 94074
               },
               {
                 "cells": [
@@ -10653,7 +10653,7 @@
                 "matchId": 959972,
                 "matchStart": "2026-12-06T12:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "2:0 (21,20)",
                 "round": 3,
                 "shortNote": "",
                 "withinRange": true
@@ -10813,6 +10813,56 @@
                   },
                   {
                     "column": 1,
+                    "value": "VK Raškovice z.s."
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "2"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "1"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "5:2"
+                  },
+                  {
+                    "column": 9,
+                    "value": "157:144"
+                  },
+                  {
+                    "column": 10,
+                    "value": "7"
+                  }
+                ],
+                "error": null,
+                "teamId": 92957
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "2."
+                  },
+                  {
+                    "column": 1,
                     "value": "T.J.Sokol Vratimov \"A\""
                   },
                   {
@@ -10854,56 +10904,6 @@
                 ],
                 "error": null,
                 "teamId": 92493
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "2."
-                  },
-                  {
-                    "column": 1,
-                    "value": "VK Raškovice z.s."
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "1"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "1"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "3:2"
-                  },
-                  {
-                    "column": 9,
-                    "value": "107:103"
-                  },
-                  {
-                    "column": 10,
-                    "value": "4"
-                  }
-                ],
-                "error": null,
-                "teamId": 92957
               },
               {
                 "cells": [
@@ -10967,7 +10967,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "1"
+                    "value": "2"
                   },
                   {
                     "column": 3,
@@ -10983,7 +10983,7 @@
                   },
                   {
                     "column": 6,
-                    "value": "1"
+                    "value": "2"
                   },
                   {
                     "column": 7,
@@ -10991,11 +10991,11 @@
                   },
                   {
                     "column": 8,
-                    "value": "0:2"
+                    "value": "0:4"
                   },
                   {
                     "column": 9,
-                    "value": "43:50"
+                    "value": "84:100"
                   },
                   {
                     "column": 10,
@@ -19241,5 +19241,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-06T11:45+01:00"
+  "updated": "2026-12-06T12:51+01:00"
 }
