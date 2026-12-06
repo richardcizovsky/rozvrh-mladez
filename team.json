@@ -10749,7 +10749,7 @@
                 "matchId": 959976,
                 "matchStart": "2026-12-06T15:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "2:1 (-18,16,10)",
                 "round": 5,
                 "shortNote": "",
                 "withinRange": true
@@ -10813,6 +10813,106 @@
                   },
                   {
                     "column": 1,
+                    "value": "SVK Nový Jičín, z.s. \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "4"
+                  },
+                  {
+                    "column": 3,
+                    "value": "2"
+                  },
+                  {
+                    "column": 4,
+                    "value": "1"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "1"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "6:3"
+                  },
+                  {
+                    "column": 9,
+                    "value": "199:185"
+                  },
+                  {
+                    "column": 10,
+                    "value": "8"
+                  }
+                ],
+                "error": null,
+                "teamId": 94045
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "2."
+                  },
+                  {
+                    "column": 1,
+                    "value": "VK Raškovice z.s."
+                  },
+                  {
+                    "column": 2,
+                    "value": "4"
+                  },
+                  {
+                    "column": 3,
+                    "value": "2"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "2"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "6:4"
+                  },
+                  {
+                    "column": 9,
+                    "value": "208:202"
+                  },
+                  {
+                    "column": 10,
+                    "value": "8"
+                  }
+                ],
+                "error": null,
+                "teamId": 92957
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "3."
+                  },
+                  {
+                    "column": 1,
                     "value": "T.J.Sokol Vratimov \"A\""
                   },
                   {
@@ -10854,106 +10954,6 @@
                 ],
                 "error": null,
                 "teamId": 92493
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "2."
-                  },
-                  {
-                    "column": 1,
-                    "value": "VK Raškovice z.s."
-                  },
-                  {
-                    "column": 2,
-                    "value": "3"
-                  },
-                  {
-                    "column": 3,
-                    "value": "2"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "1"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "5:2"
-                  },
-                  {
-                    "column": 9,
-                    "value": "157:144"
-                  },
-                  {
-                    "column": 10,
-                    "value": "7"
-                  }
-                ],
-                "error": null,
-                "teamId": 92957
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "3."
-                  },
-                  {
-                    "column": 1,
-                    "value": "SVK Nový Jičín, z.s. \"A\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "3"
-                  },
-                  {
-                    "column": 3,
-                    "value": "2"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "1"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "4:2"
-                  },
-                  {
-                    "column": 9,
-                    "value": "141:134"
-                  },
-                  {
-                    "column": 10,
-                    "value": "6"
-                  }
-                ],
-                "error": null,
-                "teamId": 94045
               },
               {
                 "cells": [
@@ -19241,5 +19241,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-06T14:37+01:00"
+  "updated": "2026-12-06T15:26+01:00"
 }
