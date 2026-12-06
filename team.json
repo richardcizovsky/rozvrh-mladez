@@ -6710,7 +6710,7 @@
                 "matchId": 960013,
                 "matchStart": "2026-12-06T10:30:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "2:0 (22,16)",
                 "round": 2,
                 "shortNote": "",
                 "withinRange": true
@@ -6846,56 +6846,6 @@
                   },
                   {
                     "column": 1,
-                    "value": "T.J. Sokol Vratimov \"B\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "1"
-                  },
-                  {
-                    "column": 3,
-                    "value": "1"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "2:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "50:27"
-                  },
-                  {
-                    "column": 10,
-                    "value": "3"
-                  }
-                ],
-                "error": null,
-                "teamId": 92491
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "2."
-                  },
-                  {
-                    "column": 1,
                     "value": "Sportovní akademie Ostrava, z.s."
                   },
                   {
@@ -6942,19 +6892,19 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "3."
+                    "value": "2."
                   },
                   {
                     "column": 1,
-                    "value": "TJ Frenštát pod Radhoštěm \"B\""
+                    "value": "T.J. Sokol Vratimov \"B\""
                   },
                   {
                     "column": 2,
-                    "value": "1"
+                    "value": "2"
                   },
                   {
                     "column": 3,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 4,
@@ -6974,15 +6924,65 @@
                   },
                   {
                     "column": 8,
-                    "value": "0:2"
+                    "value": "2:2"
                   },
                   {
                     "column": 9,
-                    "value": "40:50"
+                    "value": "88:77"
                   },
                   {
                     "column": 10,
+                    "value": "3"
+                  }
+                ],
+                "error": null,
+                "teamId": 92491
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "3."
+                  },
+                  {
+                    "column": 1,
+                    "value": "TJ Frenštát pod Radhoštěm \"B\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "2"
+                  },
+                  {
+                    "column": 3,
+                    "value": "1"
+                  },
+                  {
+                    "column": 4,
                     "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "1"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "2:2"
+                  },
+                  {
+                    "column": 9,
+                    "value": "90:88"
+                  },
+                  {
+                    "column": 10,
+                    "value": "3"
                   }
                 ],
                 "error": null,
@@ -19241,5 +19241,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-06T10:09+01:00"
+  "updated": "2026-12-06T11:09+01:00"
 }
