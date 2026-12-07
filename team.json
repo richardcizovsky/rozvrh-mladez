@@ -14625,7 +14625,7 @@
                 "homePosition": 6,
                 "match": 33,
                 "matchId": 943036,
-                "matchStart": "2026-12-09T19:20:00+01:00",
+                "matchStart": "2026-12-16T19:20:00+01:00",
                 "note": "",
                 "result": "",
                 "round": 9,
@@ -19780,5 +19780,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-07T14:22+01:00"
+  "updated": "2026-12-07T17:56+01:00"
 }
