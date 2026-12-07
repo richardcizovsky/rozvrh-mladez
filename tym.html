@@ -121,7 +121,7 @@
   table.scoreboard .team { width: 100%; }
   table.scoreboard .num { width: 1%; }
   table.scoreboard .rounds { font-variant-numeric: tabular-nums; word-spacing: 2px; }
-  table.scoreboard .rounds { font-variant-numeric: tabular-nums; word-spacing: 2px; }
+  .projected-note { padding: 8px 12px; background: #fff8e1; color: #6d5200; font-size: .85em; border-top: 1px solid #e0e0e0; }
   @media (max-width: 768px) {
     table.scoreboard th, table.scoreboard td { padding: 6px 4px; }
     table.scoreboard .team { padding-left: 6px; padding-right: 6px; }
@@ -301,6 +301,63 @@
       if (m.guestId != null && m.guestName && !isPlaceholder(m.guestName)) map.set(m.guestId, m.guestName);
     }
     return map;
+  }
+
+  // Body za umístění v kole: všechny skupiny kola seřazené podle písmene a pořadí,
+  // první ze skupiny A dostane tolik bodů, kolik týmů hrálo kolo, poslední z poslední skupiny 1 bod
+  function roundPoints(roundPlaces, r) {
+    const entries = [];
+    for (const [tid, p] of Object.entries(roundPlaces || {})) {
+      const m = /^([A-Za-z]+)(\d+)$/.exec((p && p[String(r)]) || "");
+      if (m) entries.push({ tid, letter: m[1].toUpperCase(), pos: Number(m[2]) });
+    }
+    entries.sort((a, b) => a.letter.localeCompare(b.letter) || a.pos - b.pos);
+    const pts = {};
+    entries.forEach((e, i) => { pts[e.tid] = entries.length - i; });
+    return pts;
+  }
+
+  // Když jsou všechny skupiny dalšího kola kompletně odehrané a CVF je ještě nezapočítala
+  // (Z v tabulce je menší), přičte se kolo do tabulky: Z + 1, body podle klíče, nové pořadí.
+  // Při rovnosti bodů rozhoduje vyšší počet bodů z posledního turnaje.
+  // Jakmile CVF vrátí stejný počet turnajů, používají se jen data ze serveru.
+  function projectScoreboard(sb, roundPlaces, roundsComplete) {
+    const none = { sb, added: [] };
+    if (!sb || !Array.isArray(sb.rows) || !sb.rows.length || !roundPlaces || !Array.isArray(roundsComplete)) return none;
+    const cols = (sb.columns || []).slice().sort((a, b) => a.column - b.column);
+    const byKey = k => cols.find(c => String(columnLabel(c.value) || "").trim().toUpperCase() === k);
+    const zCol = byKey("Z"), bCol = byKey("B"), rankCol = cols[0];
+    if (!zCol || !bCol || !rankCol) return none;
+    const num = v => parseInt(String(v === null || v === undefined ? "" : v).replace(/[^\d-]/g, ""), 10) || 0;
+    const rows = sb.rows.map((row, i) => ({ ...row, _i: i, _last: 0, cells: (row.cells || []).map(c => ({ ...c })) }));
+    const cell = (row, col) => row.cells.find(c => c.column === col.column);
+    const serverZ = Math.max(...rows.map(row => num((cell(row, zCol) || {}).value)));
+    const added = [];
+    for (let r = serverZ + 1; roundsComplete.includes(r); r++) {
+      const pts = roundPoints(roundPlaces, r);
+      if (!Object.keys(pts).length) break;
+      for (const row of rows) {
+        const z = cell(row, zCol), b = cell(row, bCol), p = pts[String(row.teamId)];
+        if (!z || !b || p === undefined || num(z.value) !== r - 1) continue;
+        z.value = String(r);
+        b.value = String(num(b.value) + p);
+        row._last = p;
+      }
+      added.push(r);
+    }
+    if (!added.length) return none;
+    rows.sort((a, b) => num((cell(b, bCol) || {}).value) - num((cell(a, bCol) || {}).value)
+      || b._last - a._last || a._i - b._i);
+    rows.forEach((row, i) => { const c = cell(row, rankCol); if (c) c.value = `${i + 1}.`; });
+    return { sb: { ...sb, rows }, added };
+  }
+
+  // Poznámka pod tabulkou s dopočítanými koly
+  function projectedNote(added) {
+    if (!added || !added.length) return null;
+    const list = added.map(r => `${r}.`).join(", ");
+    return el("div", { class: "projected-note" },
+      `Tabulka už obsahuje i výsledky ${list} kola – dopočítáno z odehraných skupin, CVF je zatím nezapočítala.`);
   }
 
   function renderScoreboard(sb, names, roundPlaces) {
@@ -556,8 +613,9 @@
       // Turnaj na jeden den: začátek a konec skupiny jsou stejné, datum se zobrazí pod názvem
       const day = groupSingleDay(g);
       if (day) block.append(el("div", { class: "group-date" }, day));
+      const proj = projectScoreboard(g.scoreboard, g.roundPlaces, g.roundsComplete);
       block.append(collapsible(`tab:${g.groupId || name}`, "Tabulka",
-        renderScoreboard(g.scoreboard, teamNames(g.schedule), g.roundPlaces), gh));
+        renderScoreboard(proj.sb, teamNames(g.schedule), g.roundPlaces), projectedNote(proj.added), gh));
       const showAll = ALL_MATCHES_TEAMS.includes(team.id);
       const list = getMatches(g.schedule, showAll);
       // Všechny zápasy ve stejné hale: hala se zobrazí jednou pod názvem skupiny (a data)

@@ -175,6 +175,28 @@ def scoreboard_places(sb):
     return out
 
 
+def scoreboard_complete(sb):
+    """True, když mají v tabulce skupiny všechny týmy odehrané všechny zápasy
+    (každý s každým: při n týmech má každý n - 1 utkání)."""
+    rows = (sb or {}).get("rows") or []
+    n = len(rows)
+    if n < 2:
+        return False
+    cols = sorted((sb or {}).get("columns") or [], key=lambda c: c.get("column", 0))
+    zcol = next((c.get("column") for c in cols
+                 if str(c.get("value") or "").strip().lower() in ("utkání", "z")), None)
+    if zcol is None and len(cols) > 2:
+        zcol = cols[2].get("column")
+    if zcol is None:
+        return False
+    for row in rows:
+        cell = next((c for c in row.get("cells") or [] if c.get("column") == zcol), None)
+        played = re.sub(r"\D", "", str((cell or {}).get("value") or ""))
+        if not played or int(played) != n - 1:
+            return False
+    return True
+
+
 def strip_contacts(obj):
     if isinstance(obj, dict):
         return {k: strip_contacts(v) for k, v in obj.items() if not CONTACT_RE.search(k)}
@@ -286,18 +308,24 @@ def fetch_season(season, out, token, exclude_ids=()):
         return sb_cache[gid]
 
     def round_places(cid):
-        """{teamId: {kolo: "A1"}} ze všech skupin jednotlivých kol soutěže."""
+        """({teamId: {kolo: "A1"}}, [kola, ve kterých mají všechny skupiny odehrané všechny zápasy])."""
         if cid not in rounds_cache:
             places = {}
+            complete = {}
             groups = comp_groups(cid)
             for g in groups:
                 parsed = parse_round(group_name(g))
-                if not parsed or g.get("id") is None or not group_started(g, today):
+                if not parsed or g.get("id") is None:
                     continue
                 rnd, letter = parsed
-                for tid, pos in scoreboard_places(get_scoreboard(g["id"])).items():
+                if not group_started(g, today):
+                    complete[rnd] = False
+                    continue
+                sb = get_scoreboard(g["id"])
+                complete[rnd] = complete.get(rnd, True) and scoreboard_complete(sb)
+                for tid, pos in scoreboard_places(sb).items():
                     places.setdefault(str(tid), {})[str(rnd)] = f"{letter}{pos}"
-            rounds_cache[cid] = places
+            rounds_cache[cid] = (places, sorted(r for r, ok in complete.items() if ok))
         return rounds_cache[cid]
 
     for team in data.get("collection", []):
@@ -345,9 +373,11 @@ def fetch_season(season, out, token, exclude_ids=()):
                        and not is_excluded(g.get("groupName")) and not is_excluded(g.get("competitionName"))]
         if main_groups:
             main = max(main_groups, key=lambda g: len((g.get("scoreboard") or {}).get("rows") or []))
-            places = round_places(main["competitionId"])
+            places, complete = round_places(main["competitionId"])
             if places:
                 main["roundPlaces"] = places
+                # Kola s kompletně odehranými skupinami – web je může přičíst do tabulky dřív než CVF
+                main["roundsComplete"] = complete
 
     # Čas aktualizace se zapisuje jen při skutečné změně dat (jinak by se commitovalo každou hodinu)
     old = {}

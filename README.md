@@ -176,6 +176,13 @@ jen s koly 1..Z (např. při Z = 2 jen první a druhé kolo).
 Kvalifikace a mistrovství republiky (název obsahuje „kvalifika…“, „mistrovství“, „MČR“/„MR“ nebo „republik…“)
 se nikdy neprocházejí – nepočítají se jako kolo ani jako hlavní tabulka.
 
+**Dopočítání kola dřív než CVF:** skript k hlavní skupině uloží i `roundsComplete` – kola, ve kterých mají
+všechny skupiny odehrané všechny zápasy (při n týmech má každý n − 1 utkání). Když je takové kolo o 1 vyšší
+než Z v tabulce CVF, web ho do tabulky přičte sám: Z + 1, body podle klíče (skupiny podle písmene a pořadí,
+1. ze skupiny A dostane tolik bodů, kolik týmů hrálo kolo, …, poslední z poslední skupiny 1 bod), nové pořadí
+(při rovnosti rozhodují body z posledního turnaje) a pod tabulkou poznámku. Jakmile CVF vrátí stejný počet
+turnajů, zobrazují se jen data ze serveru.
+
 ## Historie minulých sezón
 
 Data: `scripts/fetch_history.py` stáhne data týmů za sezóny **2025/26 až 2022/23** (starší CVF API nevrací) ve stejné struktuře jako `team.json` do `history202526.json`, `history202425.json`, `history202324.json` a `history202223.json`. Spouští se ručně workflowem `.github/workflows/history.yml` nebo lokálně:
