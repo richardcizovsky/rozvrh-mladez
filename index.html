@@ -406,6 +406,18 @@
     .club-photo { margin: 0; padding: 16px 20px 0; border-top: 1px solid #e0e0e0; }
     .club-photo img { display: block; width: 100%; height: auto; aspect-ratio: 720 / 365; object-fit: cover; border-radius: 8px; background: #e8ecea; }
     .club-photo + .club-info { border-top: 0; }
+    .club-photo button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 8px; overflow: hidden; }
+    .club-photo button img { transition: transform .25s; }
+    .club-photo button:hover img, .club-photo button:focus-visible img { transform: scale(1.03); }
+    /* Prohlížeč fotky na celou obrazovku (jako ve fotogalerii) */
+    dialog.lightbox { padding: 0; border: 0; max-width: 100vw; max-height: 100vh; width: 100vw; height: 100vh; background: rgba(0,0,0,0.92); color: #fff; }
+    dialog.lightbox::backdrop { background: rgba(0,0,0,0.92); }
+    .lb-inner { position: relative; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .lb-inner img { max-width: 100%; max-height: calc(100% - 60px); object-fit: contain; user-select: none; }
+    .lb-caption { margin-top: 10px; font-weight: 600; text-align: center; }
+    .lb-btn { position: absolute; background: rgba(255,255,255,0.15); color: #fff; border: 0; border-radius: 999px; width: 44px; height: 44px; font-size: 1.4em; cursor: pointer; }
+    .lb-btn:hover, .lb-btn:focus-visible { background: rgba(255,255,255,0.35); }
+    .lb-close { top: 12px; right: 12px; }
     .club-info { padding: 18px 20px 22px; border-top: 1px solid #e0e0e0; }
    .club-name { text-align: center; color: #2c3e50; font-size: 1.25em; font-weight: 700; margin: 0 0 14px; }
    .club-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
@@ -668,17 +680,23 @@
     <!-- O nás (data z club.json, generuje GitHub Action) -->
     <details class="partners">
       <summary>O nás <small>kontakty a údaje o klubu</small></summary>
-      <!-- Fotka sokolovny: loading="lazy" uvnitř sbaleného <details> = stáhne se až po rozbalení;
-           na mobilu stačí náhled 720 px (~45 kB), plná verze 1280 px (~135 kB) -->
+      <!-- Fotka sokolovny: loading="lazy" uvnitř sbaleného <details> = náhled (720 px, ~45 kB)
+           se stáhne až po rozbalení; plná verze (1280 px, ~135 kB) až po kliknutí -->
       <figure class="club-photo">
-        <a href="foto/hala.webp" target="_blank" rel="noopener">
+        <button type="button" id="clubPhotoBtn" aria-label="Zvětšit fotku: Sokolovna Vratimov">
           <img src="foto/nahled/hala.webp"
-               srcset="foto/nahled/hala.webp 720w, foto/hala.webp 1280w"
-               sizes="(max-width: 768px) 100vw, 760px"
                width="720" height="365" loading="lazy" decoding="async"
                alt="Sokolovna TJ Sokol Vratimov">
-        </a>
+        </button>
       </figure>
+      <!-- Prohlížeč fotky na celou obrazovku (stejný jako ve fotogalerii) -->
+      <dialog class="lightbox" id="lightbox" aria-label="Prohlížeč fotky">
+        <div class="lb-inner">
+          <img id="lbImg" alt="">
+          <div class="lb-caption">Sokolovna Vratimov</div>
+          <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Zavřít">✕</button>
+        </div>
+      </dialog>
       <div id="clubInfo" class="club-info"><p class="today-info">Načítání dat...</p></div>
     </details>
 
@@ -1064,6 +1082,18 @@
       }
     };
     setInterval(maybeRefreshStatic, 30000);
+    // Fotka sokolovny v sekci O nás – prohlížeč na celou obrazovku, plná fotka se stáhne až po kliknutí
+    (() => {
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lbImg');
+      document.getElementById('clubPhotoBtn').addEventListener('click', () => {
+        if (!lbImg.getAttribute('src')) { lbImg.src = 'foto/hala.webp'; lbImg.alt = 'Sokolovna TJ Sokol Vratimov'; }
+        lb.showModal();
+      });
+      document.getElementById('lbClose').addEventListener('click', () => lb.close());
+      // Klik mimo fotku zavře prohlížeč
+      lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb-inner')) lb.close(); });
+    })();
     document.addEventListener('visibilitychange', () => {
       if (!document.hidden) { loadMatches(); lastStatic = Date.now(); refreshStatic(); }
     });
