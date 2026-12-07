@@ -11417,13 +11417,13 @@
                 "guestPosition": 4,
                 "hallResponse": {
                   "hallDetail": {
-                    "name": "Sokolovna TJ Sokol Stará Bělá"
+                    "name": "Sportovní hala Nová Bělá"
                   },
-                  "id": 335,
+                  "id": 929,
                   "sportsFieldDetail": null,
                   "target": "hall",
-                  "type": "green",
-                  "value": "Sokolovna TJ Sokol Stará Bělá - Junácká 6 Ostrava - Stará Bělá"
+                  "type": "orange",
+                  "value": "Sportovní hala Nová Bělá - Krmelínská 750 Ostrava - Nová Bělá"
                 },
                 "homeId": 94060,
                 "homeName": "TJ Sokol Stará Bělá",
@@ -11495,13 +11495,13 @@
                 "guestPosition": 4,
                 "hallResponse": {
                   "hallDetail": {
-                    "name": "Sokolovna TJ Sokol Stará Bělá"
+                    "name": "Sportovní hala Nová Bělá"
                   },
-                  "id": 335,
+                  "id": 929,
                   "sportsFieldDetail": null,
                   "target": "hall",
-                  "type": "green",
-                  "value": "Sokolovna TJ Sokol Stará Bělá - Junácká 6 Ostrava - Stará Bělá"
+                  "type": "orange",
+                  "value": "Sportovní hala Nová Bělá - Krmelínská 750 Ostrava - Nová Bělá"
                 },
                 "homeId": 94060,
                 "homeName": "TJ Sokol Stará Bělá",
@@ -13999,22 +13999,22 @@
                 "withinRange": true
               },
               {
-                "guestId": 94435,
-                "guestName": "TJ Sokol Stará Bělá",
-                "guestPosition": 2,
+                "guestId": 94443,
+                "guestName": "TJ Sokol Svinov \"A\"",
+                "guestPosition": 6,
                 "hallResponse": {
                   "hallDetail": {
-                    "name": "MH Svinov"
+                    "name": "Sokolovna TJ Sokol Stará Bělá"
                   },
-                  "id": 833,
+                  "id": 335,
                   "sportsFieldDetail": null,
                   "target": "hall",
                   "type": "green",
-                  "value": "MH Svinov - Stanislavského 1270 Ostrava - Svinov"
+                  "value": "Sokolovna TJ Sokol Stará Bělá - Junácká 6 Ostrava - Stará Bělá"
                 },
-                "homeId": 94443,
-                "homeName": "TJ Sokol Svinov \"A\"",
-                "homePosition": 6,
+                "homeId": 94435,
+                "homeName": "TJ Sokol Stará Bělá",
+                "homePosition": 2,
                 "match": 26,
                 "matchId": 943029,
                 "matchStart": "2027-01-20T19:20:00+01:00",
@@ -19241,5 +19241,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-07T10:00+01:00"
+  "updated": "2026-12-07T11:14+01:00"
 }
