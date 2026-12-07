@@ -125,11 +125,17 @@ def fetch_groups(competition_id, token):
 ROUND_WORDS = ["prvn", "druh", "třet", "čtvrt", "pát", "šest", "sedm", "osm", "devát", "desát"]
 ROUND_RE = re.compile(r"(?:(\d+)\.|(" + "|".join(ROUND_WORDS) + r")\w*)\s+kolo", re.IGNORECASE)
 LETTER_RE = re.compile(r"(?:skupina|sk\.)\s*([A-Za-z])\b", re.IGNORECASE)
+# Kvalifikace a mistrovství republiky se do umístění v kolech nikdy nepočítají (ani jako hlavní tabulka)
+EXCLUDED_RE = re.compile(r"(kvalifika|mistrovstv|\bM\s*Č?\s*R\b|republik)", re.IGNORECASE)
+
+
+def is_excluded(name):
+    return isinstance(name, str) and bool(EXCLUDED_RE.search(name))
 
 
 def parse_round(name):
     """Z názvu skupiny vrátí (číslo kola, písmeno skupiny), jinak None."""
-    if not isinstance(name, str):
+    if not isinstance(name, str) or is_excluded(name):
         return None
     m = ROUND_RE.search(name)
     letters = LETTER_RE.findall(name)
@@ -335,7 +341,8 @@ def fetch_season(season, out, token, exclude_ids=()):
         # Hlavní (souhrnná) tabulka soutěže hrané na turnaje: skupina, která není kolem,
         # s nejvíce týmy. Dostane umístění týmů v jednotlivých kolech (např. {"1": "D1", "2": "C4"}).
         main_groups = [g for g in team.get("leagueGroups", [])
-                       if not parse_round(g.get("groupName")) and g.get("competitionId") is not None]
+                       if not parse_round(g.get("groupName")) and g.get("competitionId") is not None
+                       and not is_excluded(g.get("groupName")) and not is_excluded(g.get("competitionName"))]
         if main_groups:
             main = max(main_groups, key=lambda g: len((g.get("scoreboard") or {}).get("rows") or []))
             places = round_places(main["competitionId"])
