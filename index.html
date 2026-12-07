@@ -125,7 +125,7 @@
   
   
   tr.group-border-top td {
-    border-top: 5px solid #cbd5e1;
+    border-top: 3px solid #cbd5e1;
   }
   
   tbody tr.team-header td {
@@ -142,36 +142,75 @@
   tbody tr.team-links a { margin-right: 14px; }
   /* Odkazy Program a Výsledky / Tabulka / Turnaje jsou skryté (přesunuto na tym.html) */
   tbody tr.team-links { display: none; }
-  .team-hint { margin: 0; padding: 8px 12px; font-size: 0.8em; color: #555; background: #e6e6e6; border-radius: 6px; }
-  tbody tr.team-header a.team-link {
-    color: #1a5fb4;
+  /* Karta týmu přes celou šířku: název, trenéři a šipka na stránku týmu */
+  tbody tr.group-prep { --accent: #c9a227; }
+  tbody tr.group-u14a { --accent: #d9534f; }
+  tbody tr.group-u14b { --accent: #e08e2b; }
+  tbody tr.group-u16  { --accent: #2a9fd6; }
+  tbody tr.group-u18  { --accent: #27ae60; }
+  tbody tr.group-u20  { --accent: #6c5ce7; }
+  tbody tr.group-zeny { --accent: #555; }
+  tbody tr.team-header td { padding: 8px 12px 4px; }
+  .team-card {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "name trainers arrow";
+    align-items: center;
+    column-gap: 12px;
+    row-gap: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 6px 12px;
+    line-height: 1.25;
+    background: rgba(255,255,255,0.75);
+    border: 1px solid rgba(0,0,0,0.06);
+    border-left: 6px solid var(--accent, #1a5fb4);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    color: #2c3e50;
     text-decoration: none;
-    cursor: pointer;
-    display: inline-block;
-    padding: 2px 10px;
-    border: 1px solid #1a5fb4;
-    border-radius: 999px;
-    background: #eef4fc;
-    transition: background .15s, color .15s;
+    transition: transform .15s, box-shadow .15s, background .15s;
   }
-  tbody tr.team-header a.team-link::after {
-    content: " →";
-    display: inline-block;
+  .team-name { grid-area: name; font-size: 1.2em; font-weight: 700; letter-spacing: 0.02em; }
+  .team-trainers { grid-area: trainers; min-width: 0; font-size: 0.85em; font-weight: 400; color: #555; }
+  .team-trainers i { color: var(--accent, #1a5fb4); margin-right: 4px; }
+  /* Klikací karta: plné kulaté tlačítko se šipkou, ruka, zvednutí po najetí */
+  .team-arrow {
+    grid-area: arrow;
+    display: flex; align-items: center; justify-content: center;
+    width: 30px; height: 30px;
+    border-radius: 999px;
+    background: var(--accent, #1a5fb4);
+    color: #fff;
+    font-weight: 700;
     transition: transform .15s;
   }
-  tbody tr.team-header a.team-link:hover,
-  tbody tr.team-header a.team-link:focus-visible {
-    background: #1a5fb4;
-    color: #fff;
+  a.team-card { cursor: pointer; }
+  a.team-card:hover, a.team-card:focus-visible {
+    background: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
   }
-  tbody tr.team-header a.team-link:hover::after { transform: translateX(3px); }
+  a.team-card:hover .team-arrow, a.team-card:focus-visible .team-arrow { transform: translateX(3px); }
+  /* Neklikací karta (tým bez vlastní stránky): plochá, bez stínu a bez šipky */
+  .team-card-static { cursor: default; background: transparent; box-shadow: none; border-color: transparent; border-left-color: var(--accent, #1a5fb4); }
+  /* Řádky tréninků: den jako text (žádná bublina – nesmí vypadat jako tlačítko), čas tučně, místo s ikonkou */
+  #schedule tbody tr:not(.team-header):not(.team-links) td { padding-top: 5px; padding-bottom: 5px; line-height: 1.3; }
+  .day { font-weight: 600; color: #2c3e50; }
+  .day-short { display: none; }
+  #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(2) { font-weight: 600; font-variant-numeric: tabular-nums; color: #2c3e50; }
+  .time-note { font-size: 0.78em; font-weight: 400; color: #666; margin-left: 4px; }
+  .time-note::before { content: "("; }
+  .time-note::after { content: ")"; }
+  #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(3)::before {
+    content: "\f3c5";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    color: var(--accent, #888);
+    margin-right: 6px;
+    font-size: 0.9em;
+  }
   tbody tr.team-links:has(+ tr.team-links) td { border-bottom: none; padding-bottom: 0; }
-  .trainer-inline {
-    font-weight: normal;
-    font-size: 0.85em;
-    color: #555;
-    margin-left: 10px;
-  }
   .trainer {
     display: block;
     font-size: 0.85em;
@@ -182,18 +221,15 @@
   strong {
     color: #e74c3c;
   }
+  /* Společný trénink – jen informace, proto žádná bublina (nesmí vypadat jako tlačítko) */
   .combined {
-    display: inline-block;
-    background-color: rgba(41, 128, 185, 0.1);
-    color: #2980b9;
-    font-size: 0.82em;
-    padding: 3px 8px;
-    border-radius: 12px;
-    margin-left: 8px;
-    font-weight: 600;
+    color: #6b7280;
+    font-size: 0.85em;
+    margin-left: 6px;
+    white-space: nowrap;
   }
-  thead th:nth-child(1) { width: 110px; }
-  thead th:nth-child(2) { width: 190px; }
+  #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(1) { width: 110px; }
+  #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(2) { width: 190px; }
 
   @media (max-width: 768px) {
     body { margin: 10px 0; display: block; }
@@ -454,14 +490,26 @@
       .date-nav-btn { padding: 6px 12px; margin: 0 6px; }
       .partners summary, .partners .page-link { padding: 10px 12px; }
       /* Rozvrh: sloupec Den jen tak široký, jak je potřeba, zbytek dostane Místo */
-      #schedule thead th:nth-child(1) { width: 1%; }
-      #schedule thead th:nth-child(2) { width: 1%; }
+      #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(1),
+      #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(2) { width: 1%; }
       #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(1),
       #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(2) { white-space: nowrap; }
       #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(1) { padding-right: 4px; }
+      tbody tr.team-header td { padding: 6px 6px 3px; }
+      .team-card { padding: 5px 8px 5px 10px; border-left-width: 5px; column-gap: 8px; }
+      .team-name { font-size: 1.1em; }
+      .team-arrow { width: 26px; height: 26px; }
     }
     @media (max-width: 420px) {
       body { font-size: 13px; }
+      /* Úzké displeje: zkratky dnů (Po, Út…) a užší okraje, aby se vešlo místo */
+      .day-long { display: none; }
+      .day-short { display: inline; }
+      #schedule th, #schedule td { padding-left: 6px; padding-right: 6px; }
+      .combined { margin-left: 4px; }
+      /* Trenéry poznáte podle ikonky, popisek by na úzkém displeji zalamoval řádek */
+      .trainer-label { display: none; }
+      #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(3)::before { margin-right: 4px; }
     }
  </style>
 </head>
@@ -482,38 +530,30 @@
     </div>
     <details class="partners">
       <summary>Týmy <small>tréninky, tabulky, program, soupisky</small></summary>
-      <p class="team-hint">💡 Klikněte na název týmu pro další info</p>
     <table id="schedule">
-      <thead>
-        <tr>
-          <th>Den</th>
-          <th>Čas</th>
-          <th>Místo</th>
-        </tr>
-      </thead>
       <tbody>
          <!-- Přípravka -->
         <tr class="group-prep group-border-top team-header">
-          <td colspan="3">Přípravka<span class="trainer-inline">Trenér: Ramíková Š.</span></td>
+          <td colspan="3"><div class="team-card team-card-static"><span class="team-name">Přípravka</span><span class="team-trainers"><i class="fas fa-user" aria-hidden="true"></i> <span class="trainer-label">Trenér: </span>Ramíková Š.</span></div></td>
         </tr>
         <tr class="group-prep">
-          <td>Úterý</td>
+          <td><span class="day"><span class="day-long">Úterý</span><span class="day-short">Út</span></span></td>
           <td>14:30 – 16:00</td>
           <td>Škola</td>
         </tr>
         <tr class="group-prep">
-          <td>Čtvrtek</td>
-          <td>15:30 – 17:00 (mladší)</td>
+          <td><span class="day"><span class="day-long">Čtvrtek</span><span class="day-short">Čt</span></span></td>
+          <td>15:30 – 17:00<span class="time-note">mladší</span></td>
           <td>Škola</td>
         </tr>
         <tr class="group-prep">
-          <td>Čtvrtek</td>
-          <td>17:00 – 18:30 (starší)</td>
+          <td><span class="day"><span class="day-long">Čtvrtek</span><span class="day-short">Čt</span></span></td>
+          <td>17:00 – 18:30<span class="time-note">starší</span></td>
           <td>Škola</td>
         </tr>
         <!-- U14Z-A -->
         <tr class="group-u14a group-border-top team-header">
-          <td colspan="3"><a class="team-link" href="tym.html?id=92498">U14Z-A</a><span class="trainer-inline">Trenér: Kavala V.</span></td>
+          <td colspan="3"><a class="team-card" href="tym.html?id=92498"><span class="team-name">U14Z-A</span><span class="team-trainers"><i class="fas fa-user" aria-hidden="true"></i> <span class="trainer-label">Trenér: </span>Kavala V.</span><span class="team-arrow" aria-hidden="true">→</span></a></td>
         </tr>
         <tr class="group-u14a team-links">
           <td colspan="3"><a href="https://www.cvf.cz/souteze/krajske-souteze?teamId=92498&amp;competitionId=18574&amp;region=Moravskoslezsk%C3%BD&amp;mode=clubs">Program a Výsledky</a><a href="https://www.cvf.cz/souteze/krajske-souteze?filteredGroupId=28938&amp;competitionId=18574&amp;region=Moravskoslezsk%C3%BD&amp;mode=scoreboard">Tabulka</a></td>
@@ -522,22 +562,22 @@
           <td colspan="3">Turnaje: <a href="https://www.cvf.cz/souteze/krajske-souteze?mode=program&amp;competitionId=18574&amp;region=Moravskoslezsk%C3%BD&amp;filteredGroupId=29916">24.10.</a></td>
         </tr>
         <tr class="group-u14a">
-          <td>Pondělí</td>
+          <td><span class="day"><span class="day-long">Pondělí</span><span class="day-short">Po</span></span></td>
           <td>14:30 – 16:00</td>
           <td>Sokolovna</td>
         </tr>
         <tr class="group-u14a">
-          <td>Úterý</td>
+          <td><span class="day"><span class="day-long">Úterý</span><span class="day-short">Út</span></span></td>
           <td>14:30 – 16:00</td>
           <td>Sokolovna</td>
         </tr>
         <tr class="group-u14a">
-          <td>Pátek</td>
+          <td><span class="day"><span class="day-long">Pátek</span><span class="day-short">Pá</span></span></td>
           <td>14:30 – 16:30</td>
           <td>Sokolovna</td>
         </tr>
         <tr class="group-u16 group-border-top team-header">
-          <td colspan="3"><a class="team-link" href="tym.html?id=92491">U16Z-B</a><span class="trainer-inline">Trenér: Kavala V.</span></td>
+          <td colspan="3"><a class="team-card" href="tym.html?id=92491"><span class="team-name">U16Z-B</span><span class="team-trainers"><i class="fas fa-user" aria-hidden="true"></i> <span class="trainer-label">Trenér: </span>Kavala V.</span><span class="team-arrow" aria-hidden="true">→</span></a></td>
         </tr>
         <tr class="group-u16 team-links">
           <td colspan="3"><a href="https://www.cvf.cz/souteze/krajske-souteze?teamId=92491&amp;competitionId=18568&amp;region=Moravskoslezsk%C3%BD&amp;mode=clubs">Program a Výsledky</a><a href="https://www.cvf.cz/souteze/krajske-souteze?filteredGroupId=28842&amp;competitionId=18568&amp;region=Moravskoslezsk%C3%BD&amp;mode=scoreboard">Tabulka</a></td>
@@ -547,22 +587,22 @@
         </tr>
         <!-- U14Z(M)-B -->
         <tr class="group-u14b group-border-top team-header">
-          <td colspan="3">U14Z-B<span class="trainer-inline">Trenér: Cocca M.</span></td>
+          <td colspan="3"><div class="team-card team-card-static"><span class="team-name">U14Z-B</span><span class="team-trainers"><i class="fas fa-user" aria-hidden="true"></i> <span class="trainer-label">Trenér: </span>Cocca M.</span></div></td>
         </tr>
         <tr class="group-u14b">
-          <td>Pondělí</td>
+          <td><span class="day"><span class="day-long">Pondělí</span><span class="day-short">Po</span></span></td>
           <td>15:30 – 17:00</td>
           <td>Datyně</td>
         </tr>
         <tr class="group-u14b">
-          <td>Středa</td>
+          <td><span class="day"><span class="day-long">Středa</span><span class="day-short">St</span></span></td>
           <td>14:30 – 16:00</td>
           <td>Sokolovna</td>
         </tr>
 
          <!-- U16Z-A -->
          <tr class="group-u16 group-border-top team-header">
-          <td colspan="3"><a class="team-link" href="tym.html?id=92493">U16Z-A</a><span class="trainer-inline">Trenéři: Špalek J. / Kaločová K.</span></td>
+          <td colspan="3"><a class="team-card" href="tym.html?id=92493"><span class="team-name">U16Z-A</span><span class="team-trainers"><i class="fas fa-users" aria-hidden="true"></i> <span class="trainer-label">Trenéři: </span>Špalek J. / Kaločová K.</span><span class="team-arrow" aria-hidden="true">→</span></a></td>
         </tr>
         <tr class="group-u16 team-links">
           <td colspan="3"><a href="https://www.cvf.cz/souteze/krajske-souteze?teamId=92493&amp;competitionId=18568&amp;region=Moravskoslezsk%C3%BD&amp;mode=clubs">Program a Výsledky</a><a href="https://www.cvf.cz/souteze/krajske-souteze?filteredGroupId=28842&amp;competitionId=18568&amp;region=Moravskoslezsk%C3%BD&amp;mode=scoreboard">Tabulka</a></td>
@@ -571,80 +611,80 @@
           <td colspan="3">Turnaje: <a href="https://www.cvf.cz/souteze/krajske-souteze?filteredGroupId=29666&amp;competitionId=18568&amp;region=Moravskoslezsk%C3%BD&amp;mode=scoreboard">11.10.</a></td>
         </tr>
         <tr class="group-u16">
-           <td>Pondělí</td>
+           <td><span class="day"><span class="day-long">Pondělí</span><span class="day-short">Po</span></span></td>
            <td>16:00 – 17:30</td>
            <td>Sokolovna</td>
          </tr>
         <tr class="group-u16">
-          <td>Úterý</td>
+          <td><span class="day"><span class="day-long">Úterý</span><span class="day-short">Út</span></span></td>
           <td>16:00 – 17:30</td>
           <td>Sokolovna</td>
         </tr>
         <tr class="group-u16">
-          <td>Čtvrtek</td>
+          <td><span class="day"><span class="day-long">Čtvrtek</span><span class="day-short">Čt</span></span></td>
           <td>14:45 – 16:30</td>
           <td>Sokolovna</td>
         </tr>
 
         <!-- U18Z -->
         <tr class="group-u18 group-border-top team-header">
-          <td colspan="3"><a class="team-link" href="tym.html?id=92492">U18Z</a><span class="trainer-inline">Trenéři: Kavala T. / Přibylová K.</span></td>
+          <td colspan="3"><a class="team-card" href="tym.html?id=92492"><span class="team-name">U18Z</span><span class="team-trainers"><i class="fas fa-users" aria-hidden="true"></i> <span class="trainer-label">Trenéři: </span>Kavala T. / Přibylová K.</span><span class="team-arrow" aria-hidden="true">→</span></a></td>
         </tr>
         <tr class="group-u18 team-links">
           <td colspan="3"><a href="https://www.cvf.cz/souteze/krajske-souteze?teamId=92492&amp;competitionId=18566&amp;region=Moravskoslezsk%C3%BD&amp;mode=clubs">Program a Výsledky</a><a href="https://www.cvf.cz/souteze/krajske-souteze?filteredGroupId=28840&amp;competitionId=18566&amp;region=Moravskoslezsk%C3%BD&amp;mode=scoreboard">Tabulka</a></td>
         </tr>
         <tr class="group-u18">
-          <td>Pondělí</td>
+          <td><span class="day"><span class="day-long">Pondělí</span><span class="day-short">Po</span></span></td>
           <td>17:30 – 19:00</td>
           <td>Sokolovna<span class="combined">+U20Z</span></td>
         </tr>
         <tr class="group-u18">
-          <td>Čtvrtek</td>
+          <td><span class="day"><span class="day-long">Čtvrtek</span><span class="day-short">Čt</span></span></td>
           <td>16:30 – 18:00</td>
           <td>Sokolovna<span class="combined">+U20Z</span></td>
         </tr>
         <tr class="group-u18">
-          <td>Pátek</td>
+          <td><span class="day"><span class="day-long">Pátek</span><span class="day-short">Pá</span></span></td>
           <td>16:30 – 18:00</td>
           <td>Sokolovna<span class="combined">+U20Z</span></td>
         </tr>
 
         <!-- U20Z -->
         <tr class="group-u20 group-border-top team-header">
-          <td colspan="3"><a class="team-link" href="tym.html?id=92494">U20Z</a><span class="trainer-inline">Trenéři: Kavala T. / Přibylová K.</span></td>
+          <td colspan="3"><a class="team-card" href="tym.html?id=92494"><span class="team-name">U20Z</span><span class="team-trainers"><i class="fas fa-users" aria-hidden="true"></i> <span class="trainer-label">Trenéři: </span>Kavala T. / Přibylová K.</span><span class="team-arrow" aria-hidden="true">→</span></a></td>
         </tr>
         <tr class="group-u20 team-links">
           <td colspan="3"><a href="https://www.cvf.cz/souteze/krajske-souteze?teamId=92494&amp;competitionId=18564&amp;region=Moravskoslezsk%C3%BD&amp;mode=clubs">Program a Výsledky</a><a href="https://www.cvf.cz/souteze/krajske-souteze?filteredGroupId=28838&amp;competitionId=18564&amp;region=Moravskoslezsk%C3%BD&amp;mode=scoreboard">Tabulka</a></td>
         </tr>
         <tr class="group-u20">
-          <td>Pondělí</td>
+          <td><span class="day"><span class="day-long">Pondělí</span><span class="day-short">Po</span></span></td>
           <td>17:30 – 19:00</td>
           <td>Sokolovna<span class="combined">+U18Z</span></td>
         </tr>
         <tr class="group-u20">
-          <td>Úterý</td>
+          <td><span class="day"><span class="day-long">Úterý</span><span class="day-short">Út</span></span></td>
           <td>17:30 – 19:30</td>
           <td>Sokolovna<span class="combined">+Ženy</span></td>
         </tr>
         <tr class="group-u20">
-          <td>Čtvrtek</td>
+          <td><span class="day"><span class="day-long">Čtvrtek</span><span class="day-short">Čt</span></span></td>
           <td>16:30 – 18:00</td>
           <td>Sokolovna<span class="combined">+U18Z</span></td>
         </tr>
         <tr class="group-u20">
-          <td>Pátek</td>
+          <td><span class="day"><span class="day-long">Pátek</span><span class="day-short">Pá</span></span></td>
           <td>16:30 – 18:00</td>
           <td>Sokolovna<span class="combined">+U18Z</span></td>
         </tr>
         <!-- Ženy -->
         <tr class="group-zeny group-border-top team-header">
-          <td colspan="3"><a class="team-link" href="tym.html?id=94459">Ženy</a><span class="trainer-inline">Trenéři: Kavala T. / Kavala V.</span></td>
+          <td colspan="3"><a class="team-card" href="tym.html?id=94459"><span class="team-name">Ženy</span><span class="team-trainers"><i class="fas fa-users" aria-hidden="true"></i> <span class="trainer-label">Trenéři: </span>Kavala T. / Kavala V.</span><span class="team-arrow" aria-hidden="true">→</span></a></td>
         </tr>
         <tr class="group-zeny team-links">
           <td colspan="3"><a href="https://www.cvf.cz/souteze/krajske-souteze?teamId=94459&amp;competitionId=18793&amp;region=Moravskoslezsk%C3%BD&amp;mode=clubs">Program a Výsledky</a><a href="https://www.cvf.cz/souteze/krajske-souteze?filteredGroupId=29344&amp;competitionId=18793&amp;region=Moravskoslezsk%C3%BD&amp;mode=scoreboard">Tabulka</a></td>
         </tr>
         <tr class="group-zeny">
-          <td>Úterý</td>
+          <td><span class="day"><span class="day-long">Úterý</span><span class="day-short">Út</span></span></td>
           <td>17:30 – 19:30</td>
           <td>Sokolovna<span class="combined">+U20Z</span></td>
         </tr>
