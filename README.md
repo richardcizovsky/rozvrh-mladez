@@ -165,6 +165,17 @@ Stránka `index.html`:
 
 Při úpravách stylů zadávej velikosti písma v `em`, aby se na mobilu správně zmenšily.
 
+### Umístění v turnajích (U14, U16)
+
+Soutěže hrané na turnaje mají souhrnnou tabulku, kde **Z** = počet odehraných turnajů a **B** = body.
+`scripts/fetch_team.py` projde všechny skupiny soutěže (`/group/{competitionId}`), které se jmenují jako kolo
+(např. „První kolo soutěže U16Z, skupina F“, „Třetí kolo soutěže U14Z,sk. A“), a k hlavní skupině týmu
+(skupina, která není kolem, s nejvíce týmy) uloží `roundPlaces`: `{teamId: {"1": "D1", "2": "C4", …}}`
+(písmeno skupiny + pořadí). `tym.html` a `historie-tym.html` z toho v hlavní tabulce zobrazí sloupec **Turnaje**
+jen s koly 1..Z (např. při Z = 2 jen první a druhé kolo).
+Kvalifikace a mistrovství republiky (název obsahuje „kvalifika…“, „mistrovství“, „MČR“/„MR“ nebo „republik…“)
+se nikdy neprocházejí – nepočítají se jako kolo ani jako hlavní tabulka.
+
 ## Historie minulých sezón
 
 Data: `scripts/fetch_history.py` stáhne data týmů za sezóny **2025/26 až 2022/23** (starší CVF API nevrací) ve stejné struktuře jako `team.json` do `history202526.json`, `history202425.json`, `history202324.json` a `history202223.json`. Spouští se ručně workflowem `.github/workflows/history.yml` nebo lokálně:
