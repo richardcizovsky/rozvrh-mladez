@@ -120,7 +120,9 @@
   table.scoreboard th, table.scoreboard td { white-space: nowrap; }
   table.scoreboard .team { width: 100%; }
   table.scoreboard .num { width: 1%; }
-  table.scoreboard .rounds { font-variant-numeric: tabular-nums; word-spacing: 2px; }
+  table.scoreboard .rounds { font-variant-numeric: tabular-nums; }
+  table.scoreboard .rounds span + span { margin-left: .4em; }
+  @media (max-width: 600px) { table.scoreboard .rounds span + span { margin-left: 0; } }
   .projected-note { padding: 8px 12px; background: #fff8e1; color: #6d5200; font-size: .85em; border-top: 1px solid #e0e0e0; }
   @media (max-width: 768px) {
     table.scoreboard th, table.scoreboard td { padding: 6px 4px; }
@@ -377,10 +379,10 @@
       const z = parseInt(zCell ? zCell.value : "", 10) || 0;
       const out = [];
       for (let r = 1; r <= z; r++) if (p[String(r)]) out.push(p[String(r)]);
-      return out.join(" ");
+      return out;
     };
     const places = rows.map((_, ri) => placesOf(ri));
-    const showPlaces = places.some(Boolean);
+    const showPlaces = places.some(p => p.length);
     // Je sloupec (podle čísla) ve všech řádcích nulový?
     const colAllZero = colNo => rows.every(cells =>
       cells.filter(c => c.column === colNo).every(c => isZeroValue(c.value)));
@@ -421,7 +423,8 @@
       tbody.append(el("tr", { class: mine ? "me" : "" },
         ...cells.map((c, i) => el("td", { class: i === 1 ? "team" : "num", "data-key": colKey[c.column] || "" },
           c.column === teamCol && alias ? alias : c.value)),
-        showPlaces ? el("td", { class: "num rounds", "data-key": "T" }, places[ri]) : null));
+        showPlaces ? el("td", { class: "num rounds", "data-key": "T" },
+          ...[...places[ri]].map(p => el("span", {}, p))) : null));
     });
     return el("div", { class: "table-wrap" }, el("table", { class: "scoreboard" }, thead, tbody));
   }
