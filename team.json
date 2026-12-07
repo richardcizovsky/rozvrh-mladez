@@ -3542,7 +3542,7 @@
               "master": true,
               "name": "Krajský přebor Moravskoslezského kraje dívek U16",
               "parentId": 15026,
-              "publicGroupCount": 47,
+              "publicGroupCount": 48,
               "region": "Moravskoslezský",
               "regionalCategory": "Krajský přebor U16",
               "season": "2026/27",
@@ -7454,7 +7454,7 @@
               "master": true,
               "name": "Krajský přebor Moravskoslezského kraje dívek U16",
               "parentId": 15026,
-              "publicGroupCount": 47,
+              "publicGroupCount": 48,
               "region": "Moravskoslezský",
               "regionalCategory": "Krajský přebor U16",
               "season": "2026/27",
@@ -11605,6 +11605,56 @@
                   },
                   {
                     "column": 1,
+                    "value": "TJ Frenštát pod Radhoštěm \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "0"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "0"
+                  }
+                ],
+                "error": null,
+                "teamId": 93684
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "3."
+                  },
+                  {
+                    "column": 1,
                     "value": "VAM Havířov, z.s. \"A\""
                   },
                   {
@@ -11651,7 +11701,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "3."
+                    "value": "4."
                   },
                   {
                     "column": 1,
@@ -11701,7 +11751,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "4."
+                    "value": "5."
                   },
                   {
                     "column": 1,
@@ -20046,5 +20096,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-07T22:09+01:00"
+  "updated": "2026-12-07T22:18+01:00"
 }
