@@ -308,6 +308,17 @@ def fetch_season(season, out, token, exclude_ids=()):
     rounds_cache = {}
     today = datetime.now(ZoneInfo("Europe/Prague")).date().isoformat()
 
+    # Názvy týmů ze zápasů kol uložené při minulém stažení ({competitionId: {teamId: název}})
+    old_names = {}
+    if out.exists():
+        try:
+            for t in json.loads(out.read_text(encoding="utf-8")).get("collection") or []:
+                for g in t.get("leagueGroups") or []:
+                    if isinstance(g.get("teamNames"), dict) and g.get("competitionId") is not None:
+                        old_names.setdefault(g["competitionId"], {}).update(g["teamNames"])
+        except (ValueError, AttributeError):
+            old_names = {}
+
     def comp_groups(cid):
         if cid not in groups_by_comp:
             groups_by_comp[cid] = fetch_groups(cid, token) if cid is not None else []
@@ -339,15 +350,20 @@ def fetch_season(season, out, token, exclude_ids=()):
                     rounds.append((parsed, g))
             # Postupně podle kol, aby u názvů týmů vyhrál název z posledního kola
             rounds.sort(key=lambda x: x[0])
+            # Názvy týmů z minulého stažení se použijí znovu; rozpis zápasů skupiny
+            # se stahuje jen tehdy, když v ní je tým, jehož název ještě neznáme
+            names.update(old_names.get(cid, {}))
             for (rnd, letter), g in rounds:
                 if not group_started(g, today):
                     complete[rnd] = False
                     continue
                 sb = get_scoreboard(g["id"])
                 complete[rnd] = complete.get(rnd, True) and scoreboard_complete(sb)
-                for tid, pos in scoreboard_places(sb).items():
+                group_places = scoreboard_places(sb)
+                for tid, pos in group_places.items():
                     places.setdefault(str(tid), {})[str(rnd)] = f"{letter}{pos}"
-                names.update(schedule_names(get_schedule(g["id"])))
+                if any(str(tid) not in names for tid in group_places):
+                    names.update(schedule_names(get_schedule(g["id"])))
             rounds_cache[cid] = (places, sorted(r for r, ok in complete.items() if ok), names)
         return rounds_cache[cid]
 

@@ -185,7 +185,8 @@ turnajů, zobrazují se jen data ze serveru.
 
 **Názvy týmů:** tabulky používají názvy týmů tak, jak jsou uvedené v zápasech (např. „TJ Sokol F-M "B"“ místo
 „T.J. Sokol Frýdek - Místek "B"“). Tabulka skupiny bere názvy ze zápasů skupiny; hlavní tabulka bez vlastních
-zápasů dostane od skriptu `teamNames` (`{teamId: název}`) ze zápasů všech kol (platí název z posledního kola).
+zápasů dostane od skriptu `teamNames` (`{teamId: název}`) ze zápasů všech kol (platí název z posledního kola). Názvy už uložené v JSON se při dalším stažení použijí znovu –
+rozpis zápasů skupiny kola se stahuje jen tehdy, když je v ní tým, jehož název ještě neznáme.
 
 ## Historie minulých sezón
 
