@@ -291,8 +291,6 @@ def fetch_season(season, out, token, exclude_ids=()):
                 rnd, letter = parsed
                 for tid, pos in scoreboard_places(get_scoreboard(g["id"])).items():
                     places.setdefault(str(tid), {})[str(rnd)] = f"{letter}{pos}"
-            if not places and len(groups) > 1 and not any(parse_round(group_name(g)) for g in groups):
-                print(f"Soutěž {cid}: žádná skupina kola, klíče skupiny: {describe_keys(groups[0])}")
             rounds_cache[cid] = places
         return rounds_cache[cid]
 
