@@ -3810,6 +3810,56 @@
                   },
                   {
                     "column": 1,
+                    "value": "TJ Ostrava \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "102"
+                  }
+                ],
+                "error": null,
+                "teamId": 93859
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "2."
+                  },
+                  {
+                    "column": 1,
                     "value": "KV Kopřivnice, z.s."
                   },
                   {
@@ -3856,7 +3906,107 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "2."
+                    "value": "3."
+                  },
+                  {
+                    "column": 1,
+                    "value": "T.J. Sokol Frýdek - Místek \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "97"
+                  }
+                ],
+                "error": null,
+                "teamId": 93700
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "4."
+                  },
+                  {
+                    "column": 1,
+                    "value": "ŠSK Bílovec,z.s. \"B\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "1:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "90"
+                  }
+                ],
+                "error": null,
+                "teamId": 92955
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "5."
                   },
                   {
                     "column": 1,
@@ -3906,11 +4056,11 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "3."
+                    "value": "6."
                   },
                   {
                     "column": 1,
-                    "value": "ŠSK Bílovec,z.s. \"B\""
+                    "value": "VAM Havířov, z.s. \"A\""
                   },
                   {
                     "column": 2,
@@ -3946,17 +4096,17 @@
                   },
                   {
                     "column": 10,
-                    "value": "90"
+                    "value": "87"
                   }
                 ],
                 "error": null,
-                "teamId": 92955
+                "teamId": 93713
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "4."
+                    "value": "7."
                   },
                   {
                     "column": 1,
@@ -4006,7 +4156,57 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "5."
+                    "value": "8."
+                  },
+                  {
+                    "column": 1,
+                    "value": "SVK Nový Jičín, z.s. \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "81"
+                  }
+                ],
+                "error": null,
+                "teamId": 94045
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "9."
                   },
                   {
                     "column": 1,
@@ -4056,7 +4256,57 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "6."
+                    "value": "10."
+                  },
+                  {
+                    "column": 1,
+                    "value": "TJ Hlučín, z.s. \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "73"
+                  }
+                ],
+                "error": null,
+                "teamId": 93939
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "11."
                   },
                   {
                     "column": 1,
@@ -4106,7 +4356,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "7."
+                    "value": "12."
                   },
                   {
                     "column": 1,
@@ -4156,15 +4406,15 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "8."
+                    "value": "13."
                   },
                   {
                     "column": 1,
-                    "value": "TJ Ostrava \"A\""
+                    "value": "Volejbal Ostrava"
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -4196,75 +4446,25 @@
                   },
                   {
                     "column": 10,
-                    "value": "68"
+                    "value": "67"
                   }
                 ],
                 "error": null,
-                "teamId": 93859
+                "teamId": 94080
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "9."
+                    "value": "14."
                   },
                   {
                     "column": 1,
-                    "value": "T.J. Sokol Frýdek - Místek \"A\""
+                    "value": "TJ Ostrava \"B\""
                   },
                   {
                     "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "1:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "65"
-                  }
-                ],
-                "error": null,
-                "teamId": 93700
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "10."
-                  },
-                  {
-                    "column": 1,
-                    "value": "VAM Havířov, z.s. \"A\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -4296,17 +4496,67 @@
                   },
                   {
                     "column": 10,
-                    "value": "61"
+                    "value": "64"
                   }
                 ],
                 "error": null,
-                "teamId": 93713
+                "teamId": 93858
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "11."
+                    "value": "15."
+                  },
+                  {
+                    "column": 1,
+                    "value": "Happy Sport Opava,"
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "60"
+                  }
+                ],
+                "error": null,
+                "teamId": 94035
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "16."
                   },
                   {
                     "column": 1,
@@ -4356,15 +4606,15 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "12."
+                    "value": "17."
                   },
                   {
                     "column": 1,
-                    "value": "SVK Nový Jičín, z.s. \"A\""
+                    "value": "SVK Nový Jičín, z.s. \"B\""
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -4396,71 +4646,71 @@
                   },
                   {
                     "column": 10,
-                    "value": "52"
+                    "value": "53"
                   }
                 ],
                 "error": null,
-                "teamId": 94045
+                "teamId": 94044
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "13."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Hlučín, z.s. \"A\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "51"
-                  }
-                ],
-                "error": null,
-                "teamId": 93939
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "14."
+                    "value": "18."
                   },
                   {
                     "column": 1,
                     "value": "T.J. Sokol Frýdek - Místek \"B\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "1:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "48"
+                  }
+                ],
+                "error": null,
+                "teamId": 93699
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "19."
+                  },
+                  {
+                    "column": 1,
+                    "value": "SVK Nový Jičín, z.s. \"C\""
                   },
                   {
                     "column": 2,
@@ -4500,63 +4750,13 @@
                   }
                 ],
                 "error": null,
-                "teamId": 93699
+                "teamId": 94043
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "15."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Ostrava \"B\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "46"
-                  }
-                ],
-                "error": null,
-                "teamId": 93858
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "16."
+                    "value": "20."
                   },
                   {
                     "column": 1,
@@ -4606,15 +4806,15 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "17."
+                    "value": "21."
                   },
                   {
                     "column": 1,
-                    "value": "Volejbal Ostrava"
+                    "value": "VAM Havířov, z.s. \"B\""
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -4638,7 +4838,7 @@
                   },
                   {
                     "column": 8,
-                    "value": "0:0"
+                    "value": "1:0"
                   },
                   {
                     "column": 9,
@@ -4646,17 +4846,17 @@
                   },
                   {
                     "column": 10,
-                    "value": "44"
+                    "value": "41"
                   }
                 ],
                 "error": null,
-                "teamId": 94080
+                "teamId": 93712
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "18."
+                    "value": "22."
                   },
                   {
                     "column": 1,
@@ -4706,15 +4906,15 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "19."
+                    "value": "23."
                   },
                   {
                     "column": 1,
-                    "value": "Happy Sport Opava,"
+                    "value": "VK Kylešovice, z.s."
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -4746,117 +4946,17 @@
                   },
                   {
                     "column": 10,
-                    "value": "39"
+                    "value": "37"
                   }
                 ],
                 "error": null,
-                "teamId": 94035
+                "teamId": 93714
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "20."
-                  },
-                  {
-                    "column": 1,
-                    "value": "SVK Nový Jičín, z.s. \"B\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "36"
-                  }
-                ],
-                "error": null,
-                "teamId": 94044
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "21."
-                  },
-                  {
-                    "column": 1,
-                    "value": "SVK Nový Jičín, z.s. \"C\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "33"
-                  }
-                ],
-                "error": null,
-                "teamId": 94043
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "22."
+                    "value": "24."
                   },
                   {
                     "column": 1,
@@ -4906,7 +5006,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "23."
+                    "value": "25."
                   },
                   {
                     "column": 1,
@@ -4956,15 +5056,15 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "24."
+                    "value": "26."
                   },
                   {
                     "column": 1,
-                    "value": "VAM Havířov, z.s. \"B\""
+                    "value": "TJ Hlučín, z.s. \"C\""
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -5000,106 +5100,6 @@
                   }
                 ],
                 "error": null,
-                "teamId": 93712
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "25."
-                  },
-                  {
-                    "column": 1,
-                    "value": "VK Kylešovice, z.s."
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "23"
-                  }
-                ],
-                "error": null,
-                "teamId": 93714
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "26."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Hlučín, z.s. \"C\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "19"
-                  }
-                ],
-                "error": null,
                 "teamId": 93941
               },
               {
@@ -5107,6 +5107,106 @@
                   {
                     "column": 0,
                     "value": "27."
+                  },
+                  {
+                    "column": 1,
+                    "value": "Sportovní akademie Ostrava, z.s."
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "22"
+                  }
+                ],
+                "error": null,
+                "teamId": 94074
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "28."
+                  },
+                  {
+                    "column": 1,
+                    "value": "TJ Sokol Stará Bělá, z.s."
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "21"
+                  }
+                ],
+                "error": null,
+                "teamId": 94064
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "29."
                   },
                   {
                     "column": 1,
@@ -5156,7 +5256,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "28."
+                    "value": "30."
                   },
                   {
                     "column": 1,
@@ -5206,7 +5306,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "29."
+                    "value": "31."
                   },
                   {
                     "column": 1,
@@ -5256,106 +5356,6 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "30."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Sokol Stará Bělá, z.s."
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "15"
-                  }
-                ],
-                "error": null,
-                "teamId": 94064
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "31."
-                  },
-                  {
-                    "column": 1,
-                    "value": "Sportovní akademie Ostrava, z.s."
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "1:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "12"
-                  }
-                ],
-                "error": null,
-                "teamId": 94074
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
                     "value": "32."
                   },
                   {
@@ -5364,7 +5364,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -5396,7 +5396,7 @@
                   },
                   {
                     "column": 10,
-                    "value": "6"
+                    "value": "10"
                   }
                 ],
                 "error": null,
@@ -5407,6 +5407,56 @@
                   {
                     "column": 0,
                     "value": "33."
+                  },
+                  {
+                    "column": 1,
+                    "value": "TJ Hlučín, z.s. \"D\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "5"
+                  }
+                ],
+                "error": null,
+                "teamId": 93942
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "34."
                   },
                   {
                     "column": 1,
@@ -5451,56 +5501,6 @@
                 ],
                 "error": null,
                 "teamId": 93094
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "34."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Hlučín, z.s. \"D\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "1:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "3"
-                  }
-                ],
-                "error": null,
-                "teamId": 93942
               }
             ]
           },
@@ -7722,6 +7722,56 @@
                   },
                   {
                     "column": 1,
+                    "value": "TJ Ostrava \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "102"
+                  }
+                ],
+                "error": null,
+                "teamId": 93859
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "2."
+                  },
+                  {
+                    "column": 1,
                     "value": "KV Kopřivnice, z.s."
                   },
                   {
@@ -7768,7 +7818,107 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "2."
+                    "value": "3."
+                  },
+                  {
+                    "column": 1,
+                    "value": "T.J. Sokol Frýdek - Místek \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "97"
+                  }
+                ],
+                "error": null,
+                "teamId": 93700
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "4."
+                  },
+                  {
+                    "column": 1,
+                    "value": "ŠSK Bílovec,z.s. \"B\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "1:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "90"
+                  }
+                ],
+                "error": null,
+                "teamId": 92955
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "5."
                   },
                   {
                     "column": 1,
@@ -7818,11 +7968,11 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "3."
+                    "value": "6."
                   },
                   {
                     "column": 1,
-                    "value": "ŠSK Bílovec,z.s. \"B\""
+                    "value": "VAM Havířov, z.s. \"A\""
                   },
                   {
                     "column": 2,
@@ -7858,17 +8008,17 @@
                   },
                   {
                     "column": 10,
-                    "value": "90"
+                    "value": "87"
                   }
                 ],
                 "error": null,
-                "teamId": 92955
+                "teamId": 93713
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "4."
+                    "value": "7."
                   },
                   {
                     "column": 1,
@@ -7918,7 +8068,57 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "5."
+                    "value": "8."
+                  },
+                  {
+                    "column": 1,
+                    "value": "SVK Nový Jičín, z.s. \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "81"
+                  }
+                ],
+                "error": null,
+                "teamId": 94045
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "9."
                   },
                   {
                     "column": 1,
@@ -7968,7 +8168,57 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "6."
+                    "value": "10."
+                  },
+                  {
+                    "column": 1,
+                    "value": "TJ Hlučín, z.s. \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "73"
+                  }
+                ],
+                "error": null,
+                "teamId": 93939
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "11."
                   },
                   {
                     "column": 1,
@@ -8018,7 +8268,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "7."
+                    "value": "12."
                   },
                   {
                     "column": 1,
@@ -8068,15 +8318,15 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "8."
+                    "value": "13."
                   },
                   {
                     "column": 1,
-                    "value": "TJ Ostrava \"A\""
+                    "value": "Volejbal Ostrava"
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -8108,75 +8358,25 @@
                   },
                   {
                     "column": 10,
-                    "value": "68"
+                    "value": "67"
                   }
                 ],
                 "error": null,
-                "teamId": 93859
+                "teamId": 94080
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "9."
+                    "value": "14."
                   },
                   {
                     "column": 1,
-                    "value": "T.J. Sokol Frýdek - Místek \"A\""
+                    "value": "TJ Ostrava \"B\""
                   },
                   {
                     "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "1:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "65"
-                  }
-                ],
-                "error": null,
-                "teamId": 93700
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "10."
-                  },
-                  {
-                    "column": 1,
-                    "value": "VAM Havířov, z.s. \"A\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -8208,17 +8408,67 @@
                   },
                   {
                     "column": 10,
-                    "value": "61"
+                    "value": "64"
                   }
                 ],
                 "error": null,
-                "teamId": 93713
+                "teamId": 93858
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "11."
+                    "value": "15."
+                  },
+                  {
+                    "column": 1,
+                    "value": "Happy Sport Opava,"
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "60"
+                  }
+                ],
+                "error": null,
+                "teamId": 94035
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "16."
                   },
                   {
                     "column": 1,
@@ -8268,15 +8518,15 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "12."
+                    "value": "17."
                   },
                   {
                     "column": 1,
-                    "value": "SVK Nový Jičín, z.s. \"A\""
+                    "value": "SVK Nový Jičín, z.s. \"B\""
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -8308,71 +8558,71 @@
                   },
                   {
                     "column": 10,
-                    "value": "52"
+                    "value": "53"
                   }
                 ],
                 "error": null,
-                "teamId": 94045
+                "teamId": 94044
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "13."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Hlučín, z.s. \"A\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "51"
-                  }
-                ],
-                "error": null,
-                "teamId": 93939
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "14."
+                    "value": "18."
                   },
                   {
                     "column": 1,
                     "value": "T.J. Sokol Frýdek - Místek \"B\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "1:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "48"
+                  }
+                ],
+                "error": null,
+                "teamId": 93699
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "19."
+                  },
+                  {
+                    "column": 1,
+                    "value": "SVK Nový Jičín, z.s. \"C\""
                   },
                   {
                     "column": 2,
@@ -8412,63 +8662,13 @@
                   }
                 ],
                 "error": null,
-                "teamId": 93699
+                "teamId": 94043
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "15."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Ostrava \"B\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "46"
-                  }
-                ],
-                "error": null,
-                "teamId": 93858
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "16."
+                    "value": "20."
                   },
                   {
                     "column": 1,
@@ -8518,15 +8718,15 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "17."
+                    "value": "21."
                   },
                   {
                     "column": 1,
-                    "value": "Volejbal Ostrava"
+                    "value": "VAM Havířov, z.s. \"B\""
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -8550,7 +8750,7 @@
                   },
                   {
                     "column": 8,
-                    "value": "0:0"
+                    "value": "1:0"
                   },
                   {
                     "column": 9,
@@ -8558,17 +8758,17 @@
                   },
                   {
                     "column": 10,
-                    "value": "44"
+                    "value": "41"
                   }
                 ],
                 "error": null,
-                "teamId": 94080
+                "teamId": 93712
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "18."
+                    "value": "22."
                   },
                   {
                     "column": 1,
@@ -8618,15 +8818,15 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "19."
+                    "value": "23."
                   },
                   {
                     "column": 1,
-                    "value": "Happy Sport Opava,"
+                    "value": "VK Kylešovice, z.s."
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -8658,117 +8858,17 @@
                   },
                   {
                     "column": 10,
-                    "value": "39"
+                    "value": "37"
                   }
                 ],
                 "error": null,
-                "teamId": 94035
+                "teamId": 93714
               },
               {
                 "cells": [
                   {
                     "column": 0,
-                    "value": "20."
-                  },
-                  {
-                    "column": 1,
-                    "value": "SVK Nový Jičín, z.s. \"B\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "36"
-                  }
-                ],
-                "error": null,
-                "teamId": 94044
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "21."
-                  },
-                  {
-                    "column": 1,
-                    "value": "SVK Nový Jičín, z.s. \"C\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "33"
-                  }
-                ],
-                "error": null,
-                "teamId": 94043
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "22."
+                    "value": "24."
                   },
                   {
                     "column": 1,
@@ -8818,7 +8918,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "23."
+                    "value": "25."
                   },
                   {
                     "column": 1,
@@ -8868,15 +8968,15 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "24."
+                    "value": "26."
                   },
                   {
                     "column": 1,
-                    "value": "VAM Havířov, z.s. \"B\""
+                    "value": "TJ Hlučín, z.s. \"C\""
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -8912,106 +9012,6 @@
                   }
                 ],
                 "error": null,
-                "teamId": 93712
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "25."
-                  },
-                  {
-                    "column": 1,
-                    "value": "VK Kylešovice, z.s."
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "23"
-                  }
-                ],
-                "error": null,
-                "teamId": 93714
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "26."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Hlučín, z.s. \"C\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "19"
-                  }
-                ],
-                "error": null,
                 "teamId": 93941
               },
               {
@@ -9019,6 +9019,106 @@
                   {
                     "column": 0,
                     "value": "27."
+                  },
+                  {
+                    "column": 1,
+                    "value": "Sportovní akademie Ostrava, z.s."
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "22"
+                  }
+                ],
+                "error": null,
+                "teamId": 94074
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "28."
+                  },
+                  {
+                    "column": 1,
+                    "value": "TJ Sokol Stará Bělá, z.s."
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "21"
+                  }
+                ],
+                "error": null,
+                "teamId": 94064
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "29."
                   },
                   {
                     "column": 1,
@@ -9068,7 +9168,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "28."
+                    "value": "30."
                   },
                   {
                     "column": 1,
@@ -9118,7 +9218,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "29."
+                    "value": "31."
                   },
                   {
                     "column": 1,
@@ -9168,106 +9268,6 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "30."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Sokol Stará Bělá, z.s."
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "15"
-                  }
-                ],
-                "error": null,
-                "teamId": 94064
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "31."
-                  },
-                  {
-                    "column": 1,
-                    "value": "Sportovní akademie Ostrava, z.s."
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "1:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "12"
-                  }
-                ],
-                "error": null,
-                "teamId": 94074
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
                     "value": "32."
                   },
                   {
@@ -9276,7 +9276,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "2"
+                    "value": "3"
                   },
                   {
                     "column": 3,
@@ -9308,7 +9308,7 @@
                   },
                   {
                     "column": 10,
-                    "value": "6"
+                    "value": "10"
                   }
                 ],
                 "error": null,
@@ -9319,6 +9319,56 @@
                   {
                     "column": 0,
                     "value": "33."
+                  },
+                  {
+                    "column": 1,
+                    "value": "TJ Hlučín, z.s. \"D\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "5"
+                  }
+                ],
+                "error": null,
+                "teamId": 93942
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "34."
                   },
                   {
                     "column": 1,
@@ -9363,56 +9413,6 @@
                 ],
                 "error": null,
                 "teamId": 93094
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "34."
-                  },
-                  {
-                    "column": 1,
-                    "value": "TJ Hlučín, z.s. \"D\""
-                  },
-                  {
-                    "column": 2,
-                    "value": "2"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "1:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "3"
-                  }
-                ],
-                "error": null,
-                "teamId": 93942
               }
             ]
           },
@@ -19780,5 +19780,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-07T20:54+01:00"
+  "updated": "2026-12-07T21:07+01:00"
 }
