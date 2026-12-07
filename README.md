@@ -183,6 +183,10 @@ než Z v tabulce CVF, web ho do tabulky přičte sám: Z + 1, body podle klíče
 (při rovnosti rozhodují body z posledního turnaje) a pod tabulkou poznámku. Jakmile CVF vrátí stejný počet
 turnajů, zobrazují se jen data ze serveru.
 
+**Názvy týmů:** tabulky používají názvy týmů tak, jak jsou uvedené v zápasech (např. „TJ Sokol F-M "B"“ místo
+„T.J. Sokol Frýdek - Místek "B"“). Tabulka skupiny bere názvy ze zápasů skupiny; hlavní tabulka bez vlastních
+zápasů dostane od skriptu `teamNames` (`{teamId: název}`) ze zápasů všech kol (platí název z posledního kola).
+
 ## Historie minulých sezón
 
 Data: `scripts/fetch_history.py` stáhne data týmů za sezóny **2025/26 až 2022/23** (starší CVF API nevrací) ve stejné struktuře jako `team.json` do `history202526.json`, `history202425.json`, `history202324.json` a `history202223.json`. Spouští se ručně workflowem `.github/workflows/history.yml` nebo lokálně:

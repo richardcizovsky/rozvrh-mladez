@@ -311,6 +311,16 @@
     return map;
   }
 
+  // Názvy týmů pro tabulku skupiny: ze zápasů skupiny; hlavní tabulka bez vlastních zápasů
+  // použije názvy ze zápasů jednotlivých kol (teamNames ze skriptu)
+  function groupTeamNames(g) {
+    const map = teamNames(g.schedule);
+    for (const [tid, name] of Object.entries(g.teamNames || {})) {
+      if (!map.has(Number(tid)) && name) map.set(Number(tid), name);
+    }
+    return map;
+  }
+
   // Body za umístění v kole: všechny skupiny kola seřazené podle písmene a pořadí,
   // první ze skupiny A dostane tolik bodů, kolik týmů hrálo kolo, poslední z poslední skupiny 1 bod
   function roundPoints(roundPlaces, r) {
@@ -615,7 +625,7 @@
       const day = groupSingleDay(g);
       if (day) block.append(el("div", { class: "group-date" }, day));
       const proj = projectScoreboard(g.scoreboard, g.roundPlaces, g.roundsComplete);
-      block.append(collapsible("Tabulka", renderScoreboard(proj.sb, teamNames(g.schedule), g.roundPlaces), projectedNote(proj.added), renderOrganizer(g.poradatel)));
+      block.append(collapsible("Tabulka", renderScoreboard(proj.sb, groupTeamNames(g), g.roundPlaces), projectedNote(proj.added), renderOrganizer(g.poradatel)));
       const list = getMatches(g.schedule);
       // Všechny zápasy ve stejné hale: hala se zobrazí jednou pod názvem skupiny (a data)
       const halls = new Set(list.map(hallName));

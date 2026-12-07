@@ -175,6 +175,17 @@ def scoreboard_places(sb):
     return out
 
 
+def schedule_names(sc):
+    """Z rozpisu zápasů skupiny vrátí {teamId: název týmu} (bez zástupných soupeřů typu "#8")."""
+    out = {}
+    for m in (sc or {}).get("responseData") or []:
+        for id_key, name_key in (("homeId", "homeName"), ("guestId", "guestName")):
+            tid, name = m.get(id_key), m.get(name_key)
+            if tid is not None and isinstance(name, str) and name.strip() and not re.match(r"\s*#\d", name):
+                out[str(tid)] = name.strip()
+    return out
+
+
 def scoreboard_complete(sb):
     """True, když mají v tabulce skupiny všechny týmy odehrané všechny zápasy
     (každý s každým: při n týmech má každý n - 1 utkání)."""
@@ -293,6 +304,7 @@ def fetch_season(season, out, token, exclude_ids=()):
     group_cache = {}
     groups_by_comp = {}
     sb_cache = {}
+    sc_cache = {}
     rounds_cache = {}
     today = datetime.now(ZoneInfo("Europe/Prague")).date().isoformat()
 
@@ -307,17 +319,27 @@ def fetch_season(season, out, token, exclude_ids=()):
             sb_cache[gid] = strip_contacts(sb) if sb is not None else None
         return sb_cache[gid]
 
+    def get_schedule(gid):
+        if gid not in sc_cache:
+            sc = request(f"{BASE}/match/{gid}/schedule", token=token, soft=True)
+            sc_cache[gid] = strip_contacts(sc) if sc is not None else None
+        return sc_cache[gid]
+
     def round_places(cid):
-        """({teamId: {kolo: "A1"}}, [kola, ve kterých mají všechny skupiny odehrané všechny zápasy])."""
+        """({teamId: {kolo: "A1"}}, [kola, ve kterých mají všechny skupiny odehrané všechny zápasy],
+        {teamId: název týmu ze zápasů kol})."""
         if cid not in rounds_cache:
             places = {}
             complete = {}
-            groups = comp_groups(cid)
-            for g in groups:
+            names = {}
+            rounds = []
+            for g in comp_groups(cid):
                 parsed = parse_round(group_name(g))
-                if not parsed or g.get("id") is None:
-                    continue
-                rnd, letter = parsed
+                if parsed and g.get("id") is not None:
+                    rounds.append((parsed, g))
+            # Postupně podle kol, aby u názvů týmů vyhrál název z posledního kola
+            rounds.sort(key=lambda x: x[0])
+            for (rnd, letter), g in rounds:
                 if not group_started(g, today):
                     complete[rnd] = False
                     continue
@@ -325,7 +347,8 @@ def fetch_season(season, out, token, exclude_ids=()):
                 complete[rnd] = complete.get(rnd, True) and scoreboard_complete(sb)
                 for tid, pos in scoreboard_places(sb).items():
                     places.setdefault(str(tid), {})[str(rnd)] = f"{letter}{pos}"
-            rounds_cache[cid] = (places, sorted(r for r, ok in complete.items() if ok))
+                names.update(schedule_names(get_schedule(g["id"])))
+            rounds_cache[cid] = (places, sorted(r for r, ok in complete.items() if ok), names)
         return rounds_cache[cid]
 
     for team in data.get("collection", []):
@@ -354,13 +377,13 @@ def fetch_season(season, out, token, exclude_ids=()):
                 continue
             if gid not in group_cache:
                 sb = get_scoreboard(gid)
-                sc = request(f"{BASE}/match/{gid}/schedule", token=token, soft=True)
+                sc = get_schedule(gid)
                 # pořadatel = 'header' skupiny; skupiny se hledají v /group/{competitionId}
                 cid = group.get("competitionId")
                 header = next((g.get("header") for g in comp_groups(cid) if g.get("id") == gid), None)
                 group_cache[gid] = {
                     "scoreboard": sb,
-                    "schedule": strip_contacts(sc) if sc is not None else None,
+                    "schedule": sc,
                     # 'header' skupiny z /group/{competitionId}?count=500
                     "poradatel": strip_contacts(header) if header is not None else None,
                 }
@@ -373,11 +396,14 @@ def fetch_season(season, out, token, exclude_ids=()):
                        and not is_excluded(g.get("groupName")) and not is_excluded(g.get("competitionName"))]
         if main_groups:
             main = max(main_groups, key=lambda g: len((g.get("scoreboard") or {}).get("rows") or []))
-            places, complete = round_places(main["competitionId"])
+            places, complete, names = round_places(main["competitionId"])
             if places:
                 main["roundPlaces"] = places
                 # Kola s kompletně odehranými skupinami – web je může přičíst do tabulky dřív než CVF
                 main["roundsComplete"] = complete
+            if names:
+                # Názvy týmů ze zápasů kol – hlavní tabulka nemá vlastní zápasy
+                main["teamNames"] = names
 
     # Čas aktualizace se zapisuje jen při skutečné změně dat (jinak by se commitovalo každou hodinu)
     old = {}
