@@ -5504,6 +5504,42 @@
               }
             ]
           },
+          "teamNames": {
+            "92491": "TJ Sokol Vratimov \"B\"",
+            "92493": "TJ Sokol Vratimov \"A\"",
+            "92917": "VK Polanka n. O. \"B\"",
+            "92918": "VK Polanka n. O. \"A\"",
+            "92921": "VKB Frýdlant n. O. \"B\"",
+            "92923": "VKB Frýdlant n. O. \"A\"",
+            "92955": "ŠSK Bílovec \"B\"",
+            "92956": "ŠSK Bílovec \"A\"",
+            "92957": "VK Raškovice",
+            "93094": "SK Slezan Orlová",
+            "93669": "KV Kopřivnice",
+            "93672": "VO Slezská Orlice",
+            "93676": "TJ Sokol Bohumín",
+            "93684": "TJ Frenštát p. R. \"A\"",
+            "93690": "TJ Frenštát p. R. \"B\"",
+            "93698": "TJ Sokol F-M \"C\"",
+            "93699": "TJ Sokol F-M \"B\"",
+            "93700": "TJ Sokol F-M \"A\"",
+            "93712": "VAM Havířov \"B\"",
+            "93713": "VAM Havířov \"A\"",
+            "93714": "VK Kylešovice",
+            "93858": "TJ Ostrava \"B\"",
+            "93859": "TJ Ostrava \"A\"",
+            "93939": "TJ Hlučín \"A\"",
+            "93940": "TJ Hlučín \"B\"",
+            "93941": "TJ Hlučín \"C\"",
+            "93942": "TJ Hlučín \"D\"",
+            "94035": "Happy Opava",
+            "94043": "SVK Nový Jičín \"C\"",
+            "94044": "SVK Nový Jičín \"B\"",
+            "94045": "SVK Nový Jičín \"A\"",
+            "94064": "TJ Sokol Stará Bělá",
+            "94074": "SA Ostrava",
+            "94080": "Volejbal Ostrava"
+          },
           "teamNumberInGroup": 1
         },
         {
@@ -9379,6 +9415,42 @@
                 "teamId": 93094
               }
             ]
+          },
+          "teamNames": {
+            "92491": "TJ Sokol Vratimov \"B\"",
+            "92493": "TJ Sokol Vratimov \"A\"",
+            "92917": "VK Polanka n. O. \"B\"",
+            "92918": "VK Polanka n. O. \"A\"",
+            "92921": "VKB Frýdlant n. O. \"B\"",
+            "92923": "VKB Frýdlant n. O. \"A\"",
+            "92955": "ŠSK Bílovec \"B\"",
+            "92956": "ŠSK Bílovec \"A\"",
+            "92957": "VK Raškovice",
+            "93094": "SK Slezan Orlová",
+            "93669": "KV Kopřivnice",
+            "93672": "VO Slezská Orlice",
+            "93676": "TJ Sokol Bohumín",
+            "93684": "TJ Frenštát p. R. \"A\"",
+            "93690": "TJ Frenštát p. R. \"B\"",
+            "93698": "TJ Sokol F-M \"C\"",
+            "93699": "TJ Sokol F-M \"B\"",
+            "93700": "TJ Sokol F-M \"A\"",
+            "93712": "VAM Havířov \"B\"",
+            "93713": "VAM Havířov \"A\"",
+            "93714": "VK Kylešovice",
+            "93858": "TJ Ostrava \"B\"",
+            "93859": "TJ Ostrava \"A\"",
+            "93939": "TJ Hlučín \"A\"",
+            "93940": "TJ Hlučín \"B\"",
+            "93941": "TJ Hlučín \"C\"",
+            "93942": "TJ Hlučín \"D\"",
+            "94035": "Happy Opava",
+            "94043": "SVK Nový Jičín \"C\"",
+            "94044": "SVK Nový Jičín \"B\"",
+            "94045": "SVK Nový Jičín \"A\"",
+            "94064": "TJ Sokol Stará Bělá",
+            "94074": "SA Ostrava",
+            "94080": "Volejbal Ostrava"
           },
           "teamNumberInGroup": 2
         },
@@ -17512,6 +17584,29 @@
               }
             ]
           },
+          "teamNames": {
+            "92498": "TJ Sokol Vratimov",
+            "92916": "VK Polanka n. O. \"A\"",
+            "92922": "VKB Frýdlant n. O.",
+            "92954": "ŠSK Bílovec",
+            "92958": "VK Raškovice",
+            "93102": "VK Polanka n. O. \"B\"",
+            "93673": "VO Slezská Orlice",
+            "93685": "TJ Frenštát p. R.",
+            "93692": "TJ Sokol F-M \"B\"",
+            "93693": "TJ Sokol F-M \"A\"",
+            "93856": "TJ Ostrava \"B\"",
+            "93857": "TJ Ostrava \"A\"",
+            "94046": "SVK Nový Jičín \"B\"",
+            "94047": "SVK Nový Jičín \"A\"",
+            "94072": "SA Ostrava",
+            "94076": "Volejbal Ostrava",
+            "95229": "VK Karviná",
+            "95232": "KV Kopřivnice",
+            "95342": "TJ Hlučín \"B\"",
+            "95343": "TJ Hlučín \"A\"",
+            "95360": "TJ Sokol Stará Bělá"
+          },
           "teamNumberInGroup": 1
         },
         {
@@ -19685,5 +19780,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-07T14:01+01:00"
+  "updated": "2026-12-07T14:22+01:00"
 }
