@@ -3542,7 +3542,7 @@
               "master": true,
               "name": "Krajský přebor Moravskoslezského kraje dívek U16",
               "parentId": 15026,
-              "publicGroupCount": 49,
+              "publicGroupCount": 50,
               "region": "Moravskoslezský",
               "regionalCategory": "Krajský přebor U16",
               "season": "2026/27",
@@ -7454,7 +7454,7 @@
               "master": true,
               "name": "Krajský přebor Moravskoslezského kraje dívek U16",
               "parentId": 15026,
-              "publicGroupCount": 49,
+              "publicGroupCount": 50,
               "region": "Moravskoslezský",
               "regionalCategory": "Krajský přebor U16",
               "season": "2026/27",
@@ -20096,5 +20096,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-07T22:27+01:00"
+  "updated": "2026-12-07T22:37+01:00"
 }
