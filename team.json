@@ -3744,6 +3744,11 @@
               "3": "C2"
             }
           },
+          "roundsComplete": [
+            1,
+            2,
+            3
+          ],
           "schedule": {
             "allowSportsField": false,
             "responseData": [],
@@ -7615,6 +7620,11 @@
               "3": "C2"
             }
           },
+          "roundsComplete": [
+            1,
+            2,
+            3
+          ],
           "schedule": {
             "allowSportsField": false,
             "responseData": [],
@@ -16393,6 +16403,10 @@
               "2": "C3"
             }
           },
+          "roundsComplete": [
+            1,
+            2
+          ],
           "schedule": {
             "allowSportsField": false,
             "responseData": [],
@@ -19671,5 +19685,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-07T13:28+01:00"
+  "updated": "2026-12-07T14:01+01:00"
 }
