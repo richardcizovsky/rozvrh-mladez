@@ -403,7 +403,10 @@
    .partner-caption { color: #2c3e50; font-weight: 700; font-size: 0.85em; letter-spacing: 0.15em; line-height: 1; }
    @media (max-width: 768px) { .partner { width: calc(50% - 7px); } }
    /* O nás */
-   .club-info { padding: 18px 20px 22px; border-top: 1px solid #e0e0e0; }
+    .club-photo { margin: 0; padding: 16px 20px 0; border-top: 1px solid #e0e0e0; }
+    .club-photo img { display: block; width: 100%; height: auto; aspect-ratio: 720 / 365; object-fit: cover; border-radius: 8px; background: #e8ecea; }
+    .club-photo + .club-info { border-top: 0; }
+    .club-info { padding: 18px 20px 22px; border-top: 1px solid #e0e0e0; }
    .club-name { text-align: center; color: #2c3e50; font-size: 1.25em; font-weight: 700; margin: 0 0 14px; }
    .club-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
    .club-card { background: #f4f7f6; border-radius: 8px; padding: 12px 14px; border-left: 4px solid #2c3e50; }
@@ -665,6 +668,17 @@
     <!-- O nás (data z club.json, generuje GitHub Action) -->
     <details class="partners">
       <summary>O nás <small>kontakty a údaje o klubu</small></summary>
+      <!-- Fotka sokolovny: loading="lazy" uvnitř sbaleného <details> = stáhne se až po rozbalení;
+           na mobilu stačí náhled 720 px (~45 kB), plná verze 1280 px (~135 kB) -->
+      <figure class="club-photo">
+        <a href="foto/hala.webp" target="_blank" rel="noopener">
+          <img src="foto/nahled/hala.webp"
+               srcset="foto/nahled/hala.webp 720w, foto/hala.webp 1280w"
+               sizes="(max-width: 768px) 100vw, 760px"
+               width="720" height="365" loading="lazy" decoding="async"
+               alt="Sokolovna TJ Sokol Vratimov">
+        </a>
+      </figure>
       <div id="clubInfo" class="club-info"><p class="today-info">Načítání dat...</p></div>
     </details>
 
