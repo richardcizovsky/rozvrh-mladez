@@ -111,14 +111,62 @@ def find_group_list(obj):
     return []
 
 
-def fetch_group_headers(competition_id, token):
-    """Z /group/{competitionId}?count=500 vrátí {groupId: header} pro všechny skupiny soutěže."""
+def fetch_groups(competition_id, token):
+    """Z /group/{competitionId}?count=500 vrátí seznam všech skupin soutěže."""
     resp = request(f"{BASE}/group/{competition_id}?count=500", token=token, soft=True)
     groups = find_group_list(resp) if resp is not None else []
     if not groups:
         print(f"Soutěž {competition_id}: seznam skupin nenalezen, odpověď: "
               f"{describe_keys(resp) if resp is not None else 'žádná (chyba volání)'}")
-    return {g["id"]: g.get("header") for g in groups}
+    return groups
+
+
+# Skupiny jednotlivých kol (turnajů), např. "První kolo soutěže U16Z, skupina F" nebo "Třetí kolo soutěže U14Z,sk. A"
+ROUND_WORDS = ["prvn", "druh", "třet", "čtvrt", "pát", "šest", "sedm", "osm", "devát", "desát"]
+ROUND_RE = re.compile(r"(?:(\d+)\.|(" + "|".join(ROUND_WORDS) + r")\w*)\s+kolo", re.IGNORECASE)
+LETTER_RE = re.compile(r"(?:skupina|sk\.)\s*([A-Za-z])\b", re.IGNORECASE)
+
+
+def parse_round(name):
+    """Z názvu skupiny vrátí (číslo kola, písmeno skupiny), jinak None."""
+    if not isinstance(name, str):
+        return None
+    m = ROUND_RE.search(name)
+    letters = LETTER_RE.findall(name)
+    if not m or not letters:
+        return None
+    rnd = int(m.group(1)) if m.group(1) else ROUND_WORDS.index(m.group(2).lower()) + 1
+    return rnd, letters[-1].upper()
+
+
+def group_name(g):
+    for k in ("name", "groupName", "title"):
+        if isinstance(g.get(k), str):
+            return g[k]
+    return ""
+
+
+def group_started(g, today):
+    """False jen tehdy, když skupina podle data začátku teprve začne (nemá smysl stahovat tabulku)."""
+    for k in ("groupStartDate", "startDate", "dateFrom", "start"):
+        v = g.get(k)
+        if isinstance(v, str) and re.match(r"\d{4}-\d{2}-\d{2}", v):
+            return v[:10] <= today
+    return True
+
+
+def scoreboard_places(sb):
+    """Z tabulky skupiny vrátí {teamId: pořadí}."""
+    out = {}
+    for row in (sb or {}).get("rows") or []:
+        tid = row.get("teamId")
+        cells = sorted(row.get("cells") or [], key=lambda c: c.get("column", 0))
+        if tid is None or not cells:
+            continue
+        pos = re.sub(r"\D", "", str(cells[0].get("value") or ""))
+        if pos:
+            out[tid] = int(pos)
+    return out
 
 
 def strip_contacts(obj):
@@ -215,7 +263,39 @@ def fetch_season(season, out, token, exclude_ids=()):
     # Pro každý tým stáhne soutěže z leagueGroups[].competitionId (každé ID se stahuje jen jednou)
     cache = {}
     group_cache = {}
-    headers_by_comp = {}
+    groups_by_comp = {}
+    sb_cache = {}
+    rounds_cache = {}
+    today = datetime.now(ZoneInfo("Europe/Prague")).date().isoformat()
+
+    def comp_groups(cid):
+        if cid not in groups_by_comp:
+            groups_by_comp[cid] = fetch_groups(cid, token) if cid is not None else []
+        return groups_by_comp[cid]
+
+    def get_scoreboard(gid):
+        if gid not in sb_cache:
+            sb = request(f"{BASE}/group/{gid}/scoreboard", token=token, soft=True)
+            sb_cache[gid] = strip_contacts(sb) if sb is not None else None
+        return sb_cache[gid]
+
+    def round_places(cid):
+        """{teamId: {kolo: "A1"}} ze všech skupin jednotlivých kol soutěže."""
+        if cid not in rounds_cache:
+            places = {}
+            groups = comp_groups(cid)
+            for g in groups:
+                parsed = parse_round(group_name(g))
+                if not parsed or g.get("id") is None or not group_started(g, today):
+                    continue
+                rnd, letter = parsed
+                for tid, pos in scoreboard_places(get_scoreboard(g["id"])).items():
+                    places.setdefault(str(tid), {})[str(rnd)] = f"{letter}{pos}"
+            if not places and len(groups) > 1 and not any(parse_round(group_name(g)) for g in groups):
+                print(f"Soutěž {cid}: žádná skupina kola, klíče skupiny: {describe_keys(groups[0])}")
+            rounds_cache[cid] = places
+        return rounds_cache[cid]
+
     for team in data.get("collection", []):
         ids = []
         for group in team.get("leagueGroups", []):
@@ -241,20 +321,28 @@ def fetch_season(season, out, token, exclude_ids=()):
             if gid is None:
                 continue
             if gid not in group_cache:
-                sb = request(f"{BASE}/group/{gid}/scoreboard", token=token, soft=True)
+                sb = get_scoreboard(gid)
                 sc = request(f"{BASE}/match/{gid}/schedule", token=token, soft=True)
                 # pořadatel = 'header' skupiny; skupiny se hledají v /group/{competitionId}
                 cid = group.get("competitionId")
-                if cid not in headers_by_comp:
-                    headers_by_comp[cid] = fetch_group_headers(cid, token)
-                header = headers_by_comp[cid].get(gid)
+                header = next((g.get("header") for g in comp_groups(cid) if g.get("id") == gid), None)
                 group_cache[gid] = {
-                    "scoreboard": strip_contacts(sb) if sb is not None else None,
+                    "scoreboard": sb,
                     "schedule": strip_contacts(sc) if sc is not None else None,
                     # 'header' skupiny z /group/{competitionId}?count=500
                     "poradatel": strip_contacts(header) if header is not None else None,
                 }
             group.update(group_cache[gid])
+
+        # Hlavní (souhrnná) tabulka soutěže hrané na turnaje: skupina, která není kolem,
+        # s nejvíce týmy. Dostane umístění týmů v jednotlivých kolech (např. {"1": "D1", "2": "C4"}).
+        main_groups = [g for g in team.get("leagueGroups", [])
+                       if not parse_round(g.get("groupName")) and g.get("competitionId") is not None]
+        if main_groups:
+            main = max(main_groups, key=lambda g: len((g.get("scoreboard") or {}).get("rows") or []))
+            places = round_places(main["competitionId"])
+            if places:
+                main["roundPlaces"] = places
 
     # Čas aktualizace se zapisuje jen při skutečné změně dat (jinak by se commitovalo každou hodinu)
     old = {}

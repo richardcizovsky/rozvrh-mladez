@@ -117,6 +117,7 @@
   table.scoreboard th, table.scoreboard td { white-space: nowrap; }
   table.scoreboard .team { width: 100%; }
   table.scoreboard .num { width: 1%; }
+  table.scoreboard .rounds { font-variant-numeric: tabular-nums; word-spacing: 2px; }
   @media (max-width: 768px) {
     table.scoreboard th, table.scoreboard td { padding: 6px 4px; }
     table.scoreboard .team { padding-left: 6px; padding-right: 6px; }
@@ -307,12 +308,27 @@
     return map;
   }
 
-  function renderScoreboard(sb, names) {
+  function renderScoreboard(sb, names, roundPlaces) {
     if (!sb || !Array.isArray(sb.rows) || !sb.rows.length) {
       return el("div", { class: "empty" }, "Tabulka není k dispozici.");
     }
     const cols = (sb.columns || []).slice().sort((a, b) => a.column - b.column);
     const rows = sb.rows.map(row => (row.cells || []).slice().sort((a, b) => a.column - b.column));
+    // Souhrnná tabulka soutěže hrané na turnaje: Z = počet odehraných turnajů,
+    // sloupec "Turnaje" ukazuje umístění v kolech 1..Z (skupina + pořadí, např. "D1 C4")
+    const zCol = cols.find(c => String(columnLabel(c.value) || "").trim().toUpperCase() === "Z");
+    const placesOf = ri => {
+      const tid = sb.rows[ri].teamId;
+      const p = roundPlaces && tid != null ? roundPlaces[String(tid)] : null;
+      if (!p || !zCol) return "";
+      const zCell = rows[ri].find(c => c.column === zCol.column);
+      const z = parseInt(zCell ? zCell.value : "", 10) || 0;
+      const out = [];
+      for (let r = 1; r <= z; r++) if (p[String(r)]) out.push(p[String(r)]);
+      return out.join(" ");
+    };
+    const places = rows.map((_, ri) => placesOf(ri));
+    const showPlaces = places.some(Boolean);
     // Je sloupec (podle čísla) ve všech řádcích nulový?
     const colAllZero = colNo => rows.every(cells =>
       cells.filter(c => c.column === colNo).every(c => isZeroValue(c.value)));
@@ -339,7 +355,8 @@
     const colKey = {};
     for (const c of shownCols) colKey[c.column] = String(columnLabel(c.value) || "").trim().toUpperCase();
     const thead = el("thead", {}, el("tr", {}, ...shownCols.map((c, i) =>
-      el("th", { class: i === 1 ? "team" : "num", "data-key": colKey[c.column] }, columnLabel(c.value)))));
+      el("th", { class: i === 1 ? "team" : "num", "data-key": colKey[c.column] }, columnLabel(c.value))),
+      showPlaces ? el("th", { class: "num rounds", "data-key": "T", title: "Umístění v jednotlivých turnajích (skupina + pořadí)" }, "Turnaje") : null));
     const tbody = el("tbody");
     // Sloupec s názvem týmu (druhý sloupec tabulky)
     const teamCol = cols[1] ? cols[1].column : null;
@@ -351,7 +368,8 @@
       const alias = names && tid !== null && tid !== undefined ? names.get(tid) : "";
       tbody.append(el("tr", { class: mine ? "me" : "" },
         ...cells.map((c, i) => el("td", { class: i === 1 ? "team" : "num", "data-key": colKey[c.column] || "" },
-          c.column === teamCol && alias ? alias : c.value))));
+          c.column === teamCol && alias ? alias : c.value)),
+        showPlaces ? el("td", { class: "num rounds", "data-key": "T" }, places[ri]) : null));
     });
     return el("div", { class: "table-wrap" }, el("table", { class: "scoreboard" }, thead, tbody));
   }
@@ -535,7 +553,7 @@
       // Turnaj na jeden den: začátek a konec skupiny jsou stejné, datum se zobrazí pod názvem
       const day = groupSingleDay(g);
       if (day) block.append(el("div", { class: "group-date" }, day));
-      block.append(collapsible("Tabulka", renderScoreboard(g.scoreboard, teamNames(g.schedule)), renderOrganizer(g.poradatel)));
+      block.append(collapsible("Tabulka", renderScoreboard(g.scoreboard, teamNames(g.schedule), g.roundPlaces), renderOrganizer(g.poradatel)));
       const list = getMatches(g.schedule);
       // Všechny zápasy ve stejné hale: hala se zobrazí jednou pod názvem skupiny (a data)
       const halls = new Set(list.map(hallName));
