@@ -3542,7 +3542,7 @@
               "master": true,
               "name": "Krajský přebor Moravskoslezského kraje dívek U16",
               "parentId": 15026,
-              "publicGroupCount": 45,
+              "publicGroupCount": 47,
               "region": "Moravskoslezský",
               "regionalCategory": "Krajský přebor U16",
               "season": "2026/27",
@@ -7454,7 +7454,7 @@
               "master": true,
               "name": "Krajský přebor Moravskoslezského kraje dívek U16",
               "parentId": 15026,
-              "publicGroupCount": 45,
+              "publicGroupCount": 47,
               "region": "Moravskoslezský",
               "regionalCategory": "Krajský přebor U16",
               "season": "2026/27",
@@ -11484,6 +11484,272 @@
             ]
           },
           "teamNumberInGroup": 5
+        },
+        {
+          "competitionId": 18568,
+          "competitionName": "Krajský přebor Moravskoslezského kraje dívek U16",
+          "competitionSeason": "2026/27",
+          "groupEndDate": "2027-01-17T00:00:00+01:00",
+          "groupId": 30607,
+          "groupName": "Čtvrté kolo soutěže U16Z, skupina B",
+          "groupStartDate": "2027-01-17T00:00:00+01:00",
+          "poradatel": "Pořadatel:",
+          "schedule": {
+            "allowSportsField": false,
+            "responseData": [],
+            "showHallColumn": false
+          },
+          "scoreboard": {
+            "columns": [
+              {
+                "column": 0,
+                "value": "p."
+              },
+              {
+                "column": 1,
+                "value": "družstvo"
+              },
+              {
+                "column": 2,
+                "value": "utkání"
+              },
+              {
+                "column": 3,
+                "value": "V3"
+              },
+              {
+                "column": 4,
+                "value": "V2"
+              },
+              {
+                "column": 5,
+                "value": "P1"
+              },
+              {
+                "column": 6,
+                "value": "P0"
+              },
+              {
+                "column": 7,
+                "value": "K"
+              },
+              {
+                "column": 8,
+                "value": "sety"
+              },
+              {
+                "column": 9,
+                "value": "míče"
+              },
+              {
+                "column": 10,
+                "value": "body"
+              }
+            ],
+            "rows": [
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "1."
+                  },
+                  {
+                    "column": 1,
+                    "value": "T.J.Sokol Vratimov \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "0"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "0"
+                  }
+                ],
+                "error": null,
+                "teamId": 92493
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "2."
+                  },
+                  {
+                    "column": 1,
+                    "value": "VAM Havířov, z.s. \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "0"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "0"
+                  }
+                ],
+                "error": null,
+                "teamId": 93713
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "3."
+                  },
+                  {
+                    "column": 1,
+                    "value": "VK Polanka nad Odrou, z.s. \"A\""
+                  },
+                  {
+                    "column": 2,
+                    "value": "0"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "0"
+                  }
+                ],
+                "error": null,
+                "teamId": 92918
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "4."
+                  },
+                  {
+                    "column": 1,
+                    "value": "VK Raškovice z.s."
+                  },
+                  {
+                    "column": 2,
+                    "value": "0"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "0"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 9,
+                    "value": "0:0"
+                  },
+                  {
+                    "column": 10,
+                    "value": "0"
+                  }
+                ],
+                "error": null,
+                "teamId": 92957
+              }
+            ]
+          },
+          "teamNumberInGroup": 3
         }
       ],
       "letter": "A",
@@ -19780,5 +20046,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-07T21:07+01:00"
+  "updated": "2026-12-07T22:09+01:00"
 }
