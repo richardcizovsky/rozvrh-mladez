@@ -256,6 +256,8 @@
   .footer-links img { width: 20px; height: 20px; border-radius: 4px; background: #fff; object-fit: contain; }
   .footer-links i { font-size: 20px; width: 20px; text-align: center; }
   @media (max-width: 420px) { .footer-links { gap: 8px 12px; } }
+  /* FB a Instagram se v patičce skryjí, když by odkazy zabraly víc než 2 řádky (jsou i v hlavičce) */
+  footer.no-social .footer-social { display: none; }
   footer {
     margin-top: 50px;
     padding: 12px 16px;
@@ -784,8 +786,8 @@
         <a href="https://ezapis.cvf.cz/"><img src="logos/ikony/ezapis.webp" alt="" width="20" height="20" loading="lazy">eZapis</a>
         <a href="https://eos.sokolvratimov.cz/"><img src="logos/ikony/eos.webp" alt="" width="20" height="20" loading="lazy">eos Vratimov</a>
         <a href="https://sokolvratimov.cz/"><img src="logos/ikony/sokol.webp" alt="" width="20" height="20" loading="lazy">Sokol Vratimov</a>
-        <a href="https://www.facebook.com/profile.php?id=61551862265058"><i class="fab fa-facebook" aria-hidden="true"></i>Facebook</a>
-        <a href="https://www.instagram.com/volejbalvratimov/"><i class="fab fa-instagram" aria-hidden="true"></i>Instagram</a>
+        <a class="footer-social" href="https://www.facebook.com/profile.php?id=61551862265058"><i class="fab fa-facebook" aria-hidden="true"></i>Facebook</a>
+        <a class="footer-social" href="https://www.instagram.com/volejbalvratimov/"><i class="fab fa-instagram" aria-hidden="true"></i>Instagram</a>
       </p>
     </footer>
   </div>
@@ -996,6 +998,7 @@
         };
         swap('#schedule');
         swap('footer');
+        fitFooter();
       } catch (e) { /* ignoruj, zkusí se příště */ }
     }
 
@@ -1084,6 +1087,18 @@
       }
     }
     loadClub();
+    // Patička: FB a Instagram jen pokud se odkazy vejdou do 2 řádků
+    function fitFooter() {
+      const footer = document.querySelector('footer');
+      const links = footer && footer.querySelector('.footer-links');
+      if (!links) return;
+      footer.classList.remove('no-social');
+      const rows = new Set([...links.children].map(a => Math.round(a.offsetTop)));
+      if (rows.size > 2) footer.classList.add('no-social');
+    }
+    fitFooter();
+    new ResizeObserver(fitFooter).observe(document.documentElement);
+    if (document.fonts) document.fonts.ready.then(fitFooter);
     setInterval(() => { if (!document.hidden) loadClub(); }, 5 * 60 * 1000);
 
     loadMatches();
