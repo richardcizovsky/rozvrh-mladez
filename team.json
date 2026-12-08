@@ -15287,7 +15287,7 @@
                 "matchId": 943039,
                 "matchStart": "2026-12-08T17:45:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "3:1 (25,-11,21,22)",
                 "round": 9,
                 "shortNote": "",
                 "withinRange": true
@@ -16291,11 +16291,11 @@
                   },
                   {
                     "column": 2,
-                    "value": "6"
+                    "value": "7"
                   },
                   {
                     "column": 3,
-                    "value": "4"
+                    "value": "5"
                   },
                   {
                     "column": 4,
@@ -16315,15 +16315,15 @@
                   },
                   {
                     "column": 8,
-                    "value": "18:7"
+                    "value": "21:8"
                   },
                   {
                     "column": 9,
-                    "value": "576:509"
+                    "value": "664:602"
                   },
                   {
                     "column": 10,
-                    "value": "16"
+                    "value": "19"
                   }
                 ],
                 "error": null,
@@ -16541,7 +16541,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "7"
+                    "value": "8"
                   },
                   {
                     "column": 3,
@@ -16557,7 +16557,7 @@
                   },
                   {
                     "column": 6,
-                    "value": "3"
+                    "value": "4"
                   },
                   {
                     "column": 7,
@@ -16565,11 +16565,11 @@
                   },
                   {
                     "column": 8,
-                    "value": "12:14"
+                    "value": "13:17"
                   },
                   {
                     "column": 9,
-                    "value": "559:561"
+                    "value": "652:649"
                   },
                   {
                     "column": 10,
@@ -20362,5 +20362,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-08T10:08+01:00"
+  "updated": "2026-12-08T19:45+01:00"
 }
