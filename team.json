@@ -19735,9 +19735,9 @@
                 "withinRange": true
               },
               {
-                "guestId": 93673,
-                "guestName": "VO Slezská Orlice",
-                "guestPosition": 5,
+                "guestId": 92922,
+                "guestName": "VKB Frýdlant n. O.",
+                "guestPosition": 4,
                 "hallResponse": {
                   "hallDetail": null,
                   "id": 263,
@@ -19759,9 +19759,9 @@
                 "withinRange": true
               },
               {
-                "guestId": 92922,
-                "guestName": "VKB Frýdlant n. O.",
-                "guestPosition": 4,
+                "guestId": 92498,
+                "guestName": "TJ Sokol Vratimov",
+                "guestPosition": 2,
                 "hallResponse": {
                   "hallDetail": null,
                   "id": 263,
@@ -19770,9 +19770,9 @@
                   "type": null,
                   "value": "Tělocvična ZŠ Gen. Píky  - Gen. Píky 2975 Ostrava - Moravská Ostrava"
                 },
-                "homeId": 93693,
-                "homeName": "TJ Sokol F-M \"A\"",
-                "homePosition": 1,
+                "homeId": 93673,
+                "homeName": "VO Slezská Orlice",
+                "homePosition": 5,
                 "match": 4,
                 "matchId": 959896,
                 "matchStart": "2026-12-12T10:30:00+01:00",
@@ -19783,9 +19783,9 @@
                 "withinRange": true
               },
               {
-                "guestId": 93673,
-                "guestName": "VO Slezská Orlice",
-                "guestPosition": 5,
+                "guestId": 93693,
+                "guestName": "TJ Sokol F-M \"A\"",
+                "guestPosition": 1,
                 "hallResponse": {
                   "hallDetail": null,
                   "id": 263,
@@ -19818,9 +19818,9 @@
                   "type": null,
                   "value": "Tělocvična ZŠ Gen. Píky  - Gen. Píky 2975 Ostrava - Moravská Ostrava"
                 },
-                "homeId": 93857,
-                "homeName": "TJ Ostrava \"A\"",
-                "homePosition": 3,
+                "homeId": 93673,
+                "homeName": "VO Slezská Orlice",
+                "homePosition": 5,
                 "match": 6,
                 "matchId": 959898,
                 "matchStart": "2026-12-12T12:00:00+01:00",
@@ -19879,9 +19879,9 @@
                 "withinRange": true
               },
               {
-                "guestId": 93673,
-                "guestName": "VO Slezská Orlice",
-                "guestPosition": 5,
+                "guestId": 93693,
+                "guestName": "TJ Sokol F-M \"A\"",
+                "guestPosition": 1,
                 "hallResponse": {
                   "hallDetail": null,
                   "id": 263,
@@ -19903,9 +19903,9 @@
                 "withinRange": true
               },
               {
-                "guestId": 92498,
-                "guestName": "TJ Sokol Vratimov",
-                "guestPosition": 2,
+                "guestId": 93673,
+                "guestName": "VO Slezská Orlice",
+                "guestPosition": 5,
                 "hallResponse": {
                   "hallDetail": null,
                   "id": 263,
@@ -19914,9 +19914,9 @@
                   "type": null,
                   "value": "Tělocvična ZŠ Gen. Píky  - Gen. Píky 2975 Ostrava - Moravská Ostrava"
                 },
-                "homeId": 93693,
-                "homeName": "TJ Sokol F-M \"A\"",
-                "homePosition": 1,
+                "homeId": 93857,
+                "homeName": "TJ Ostrava \"A\"",
+                "homePosition": 3,
                 "match": 10,
                 "matchId": 959902,
                 "matchStart": "2026-12-12T15:00:00+01:00",
@@ -20362,5 +20362,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-08T19:45+01:00"
+  "updated": "2026-12-09T08:35+01:00"
 }
