@@ -172,7 +172,6 @@
     line-height: 1.25;
     background: rgba(255,255,255,0.75);
     border: 1px solid rgba(0,0,0,0.06);
-    border-left: 6px solid var(--accent, #1a5fb4);
     border-radius: 10px;
     box-shadow: 0 2px 6px rgba(0,0,0,0.06);
     color: #2c3e50;
@@ -201,7 +200,7 @@
   }
   a.team-card:hover .team-arrow, a.team-card:focus-visible .team-arrow { transform: translateX(3px); }
   /* Neklikací karta (tým bez vlastní stránky): plochá, bez stínu a bez šipky */
-  .team-card-static { cursor: default; background: transparent; box-shadow: none; border-color: transparent; border-left-color: var(--accent, #1a5fb4); }
+  .team-card-static { cursor: default; background: transparent; box-shadow: none; border-color: transparent; }
   /* Řádky tréninků: den jako text (žádná bublina – nesmí vypadat jako tlačítko), čas tučně, místo s ikonkou */
   #schedule tbody tr:not(.team-header):not(.team-links) td { padding-top: 5px; padding-bottom: 5px; line-height: 1.3; }
   .day { font-weight: 600; color: #2c3e50; }
@@ -511,7 +510,7 @@
       #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(2) { white-space: nowrap; }
       #schedule tbody tr:not(.team-header):not(.team-links) td:nth-child(1) { padding-right: 4px; }
       tbody tr.team-header td { padding: 6px 6px 3px; }
-      .team-card { padding: 5px 8px 5px 10px; border-left-width: 5px; column-gap: 8px; }
+      .team-card { padding: 5px 8px 5px 10px; column-gap: 8px; }
       .team-name { font-size: 1.1em; }
       .team-arrow { width: 26px; height: 26px; }
     }
