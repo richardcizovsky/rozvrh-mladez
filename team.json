@@ -7263,7 +7263,7 @@
           "groupId": 30610,
           "groupName": "Čtvrté kolo soutěže U16Z, skupina E",
           "groupStartDate": "2027-01-17T00:00:00+01:00",
-          "poradatel": "Pořadatel:",
+          "poradatel": "Pořadatel: TJ Nový Jičín, ZŠ Komenského, 2 hřiště ",
           "schedule": {
             "allowSportsField": false,
             "responseData": [],
@@ -20362,5 +20362,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-09T08:35+01:00"
+  "updated": "2026-12-10T14:44+01:00"
 }
