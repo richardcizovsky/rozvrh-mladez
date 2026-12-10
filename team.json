@@ -7266,7 +7266,152 @@
           "poradatel": "Pořadatel: TJ Nový Jičín, ZŠ Komenského, 2 hřiště ",
           "schedule": {
             "allowSportsField": false,
-            "responseData": [],
+            "responseData": [
+              {
+                "guestId": 92491,
+                "guestName": "TJ Sokol Vratimov \"B\"",
+                "guestPosition": 4,
+                "hallResponse": {
+                  "hallDetail": null,
+                  "id": 809,
+                  "sportsFieldDetail": null,
+                  "target": null,
+                  "type": null,
+                  "value": "Tělocvičny ZŠ Komenského 66 - Komenského 571 Nový Jičín"
+                },
+                "homeId": 94044,
+                "homeName": "SVK Nový Jičín \"B\"",
+                "homePosition": 1,
+                "match": 1,
+                "matchId": 962055,
+                "matchStart": "2027-01-17T09:00:00+01:00",
+                "note": "",
+                "result": "",
+                "round": 1,
+                "shortNote": "",
+                "withinRange": true
+              },
+              {
+                "guestId": 93714,
+                "guestName": "VK Kylešovice",
+                "guestPosition": 3,
+                "hallResponse": {
+                  "hallDetail": null,
+                  "id": 809,
+                  "sportsFieldDetail": null,
+                  "target": null,
+                  "type": null,
+                  "value": "Tělocvičny ZŠ Komenského 66 - Komenského 571 Nový Jičín"
+                },
+                "homeId": 94043,
+                "homeName": "SVK Nový Jičín \"C\"",
+                "homePosition": 2,
+                "match": 2,
+                "matchId": 962056,
+                "matchStart": "2027-01-17T09:00:00+01:00",
+                "note": "",
+                "result": "",
+                "round": 1,
+                "shortNote": "",
+                "withinRange": true
+              },
+              {
+                "guestId": 93714,
+                "guestName": "VK Kylešovice",
+                "guestPosition": 3,
+                "hallResponse": {
+                  "hallDetail": null,
+                  "id": 809,
+                  "sportsFieldDetail": null,
+                  "target": null,
+                  "type": null,
+                  "value": "Tělocvičny ZŠ Komenského 66 - Komenského 571 Nový Jičín"
+                },
+                "homeId": 94044,
+                "homeName": "SVK Nový Jičín \"B\"",
+                "homePosition": 1,
+                "match": 3,
+                "matchId": 962057,
+                "matchStart": "2027-01-17T10:30:00+01:00",
+                "note": "",
+                "result": "",
+                "round": 2,
+                "shortNote": "",
+                "withinRange": true
+              },
+              {
+                "guestId": 92491,
+                "guestName": "TJ Sokol Vratimov \"B\"",
+                "guestPosition": 4,
+                "hallResponse": {
+                  "hallDetail": null,
+                  "id": 809,
+                  "sportsFieldDetail": null,
+                  "target": null,
+                  "type": null,
+                  "value": "Tělocvičny ZŠ Komenského 66 - Komenského 571 Nový Jičín"
+                },
+                "homeId": 94043,
+                "homeName": "SVK Nový Jičín \"C\"",
+                "homePosition": 2,
+                "match": 4,
+                "matchId": 962058,
+                "matchStart": "2027-01-17T10:30:00+01:00",
+                "note": "",
+                "result": "",
+                "round": 2,
+                "shortNote": "",
+                "withinRange": true
+              },
+              {
+                "guestId": 94043,
+                "guestName": "SVK Nový Jičín \"C\"",
+                "guestPosition": 2,
+                "hallResponse": {
+                  "hallDetail": null,
+                  "id": 809,
+                  "sportsFieldDetail": null,
+                  "target": null,
+                  "type": null,
+                  "value": "Tělocvičny ZŠ Komenského 66 - Komenského 571 Nový Jičín"
+                },
+                "homeId": 94044,
+                "homeName": "SVK Nový Jičín \"B\"",
+                "homePosition": 1,
+                "match": 5,
+                "matchId": 962059,
+                "matchStart": "2027-01-17T12:00:00+01:00",
+                "note": "",
+                "result": "",
+                "round": 3,
+                "shortNote": "",
+                "withinRange": true
+              },
+              {
+                "guestId": 92491,
+                "guestName": "TJ Sokol Vratimov \"B\"",
+                "guestPosition": 4,
+                "hallResponse": {
+                  "hallDetail": null,
+                  "id": 809,
+                  "sportsFieldDetail": null,
+                  "target": null,
+                  "type": null,
+                  "value": "Tělocvičny ZŠ Komenského 66 - Komenského 571 Nový Jičín"
+                },
+                "homeId": 93714,
+                "homeName": "VK Kylešovice",
+                "homePosition": 3,
+                "match": 6,
+                "matchId": 962060,
+                "matchStart": "2027-01-17T12:00:00+01:00",
+                "note": "",
+                "result": "",
+                "round": 3,
+                "shortNote": "",
+                "withinRange": true
+              }
+            ],
             "showHallColumn": false
           },
           "scoreboard": {
@@ -20362,5 +20507,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-10T14:44+01:00"
+  "updated": "2026-12-10T16:07+01:00"
 }
