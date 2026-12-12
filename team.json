@@ -17120,7 +17120,7 @@
             "92498": {
               "1": "A2",
               "2": "A2",
-              "3": "A1"
+              "3": "A2"
             },
             "92916": {
               "1": "A5",
@@ -17150,7 +17150,7 @@
             "93673": {
               "1": "C1",
               "2": "B1",
-              "3": "A2"
+              "3": "A3"
             },
             "93685": {
               "1": "C4",
@@ -17165,7 +17165,7 @@
             "93693": {
               "1": "B1",
               "2": "A1",
-              "3": "A3"
+              "3": "A1"
             },
             "93856": {
               "1": "A4",
@@ -19967,7 +19967,7 @@
                 "matchId": 959897,
                 "matchStart": "2026-12-12T12:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "0:2 (-23,-23)",
                 "round": 1,
                 "shortNote": "",
                 "withinRange": true
@@ -20151,7 +20151,7 @@
                   },
                   {
                     "column": 1,
-                    "value": "TJ Sokol Vratimov"
+                    "value": "Tělocvičná jednota Sokol Frýdek - Místek A"
                   },
                   {
                     "column": 2,
@@ -20159,11 +20159,11 @@
                   },
                   {
                     "column": 3,
-                    "value": "1"
+                    "value": "2"
                   },
                   {
                     "column": 4,
-                    "value": "1"
+                    "value": "0"
                   },
                   {
                     "column": 5,
@@ -20179,11 +20179,61 @@
                   },
                   {
                     "column": 8,
-                    "value": "4:1"
+                    "value": "4:0"
                   },
                   {
                     "column": 9,
-                    "value": "109:96"
+                    "value": "100:78"
+                  },
+                  {
+                    "column": 10,
+                    "value": "6"
+                  }
+                ],
+                "error": null,
+                "teamId": 93693
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "2."
+                  },
+                  {
+                    "column": 1,
+                    "value": "TJ Sokol Vratimov"
+                  },
+                  {
+                    "column": 2,
+                    "value": "3"
+                  },
+                  {
+                    "column": 3,
+                    "value": "1"
+                  },
+                  {
+                    "column": 4,
+                    "value": "1"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "1"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "4:3"
+                  },
+                  {
+                    "column": 9,
+                    "value": "155:146"
                   },
                   {
                     "column": 10,
@@ -20197,7 +20247,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "2."
+                    "value": "3."
                   },
                   {
                     "column": 1,
@@ -20242,56 +20292,6 @@
                 ],
                 "error": null,
                 "teamId": 93673
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "3."
-                  },
-                  {
-                    "column": 1,
-                    "value": "Tělocvičná jednota Sokol Frýdek - Místek A"
-                  },
-                  {
-                    "column": 2,
-                    "value": "1"
-                  },
-                  {
-                    "column": 3,
-                    "value": "1"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "2:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "50:32"
-                  },
-                  {
-                    "column": 10,
-                    "value": "3"
-                  }
-                ],
-                "error": null,
-                "teamId": 93693
               },
               {
                 "cells": [
@@ -20528,5 +20528,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-12T12:28+01:00"
+  "updated": "2026-12-12T12:32+01:00"
 }
