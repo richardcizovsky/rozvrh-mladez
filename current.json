@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 11:13",
+  "updated": "2026-12-12 11:25",
   "days": [
     {
       "date": "2026-12-12",
@@ -17,16 +17,16 @@
           "skupina": "MS-U14Z-T3A",
           "cas": "10:30",
           "cislo": "(4)",
-          "tymy": "VO Slezská Orlice - TJ Sokol Vratimov LIVE",
-          "stav": "-",
-          "badge": "",
+          "tymy": "VO Slezská Orlice - TJ Sokol Vratimov",
+          "stav": "1:2 (19,-22,-7)",
+          "badge": "PLAY",
           "href": "https://ezapis.cvf.cz/online/view.php?match=959896"
         },
         {
           "skupina": "MS-U14Z-T3A",
           "cas": "12:00",
           "cislo": "(5)",
-          "tymy": "TJ Sokol Vratimov - TJ Sokol F-M \"A\"",
+          "tymy": "TJ Sokol Vratimov - TJ Sokol F-M \"A\" LIVE",
           "stav": "-",
           "badge": "",
           "href": "https://ezapis.cvf.cz/online/view.php?match=959897"
@@ -53,9 +53,9 @@
           "skupina": "MS-U18ZA",
           "cas": "14:00",
           "cislo": "(80)",
-          "tymy": "TJ Odry - TJ Sokol Vratimov",
+          "tymy": "TJ Odry - TJ Sokol Vratimov LIVE",
           "stav": "-",
-          "badge": "PAUSE",
+          "badge": "",
           "href": "https://ezapis.cvf.cz/online/view.php?match=936608"
         }
       ]
