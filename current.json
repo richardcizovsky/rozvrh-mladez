@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 06:52",
+  "updated": "2026-12-12 07:06",
   "days": [
     {
       "date": "2026-12-12",
@@ -8,9 +8,9 @@
           "skupina": "MS-U14Z-T3A",
           "cas": "09:00",
           "cislo": "(2)",
-          "tymy": "TJ Sokol Vratimov - VKB Frýdlant n. O. LIVE",
+          "tymy": "TJ Sokol Vratimov - VKB Frýdlant n. O.",
           "stav": "-",
-          "badge": "",
+          "badge": "PAUSE",
           "href": "https://ezapis.cvf.cz/online/view.php?match=959894"
         },
         {
