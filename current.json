@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 12:26",
+  "updated": "2026-12-12 12:32",
   "days": [
     {
       "date": "2026-12-12",
@@ -26,9 +26,9 @@
           "skupina": "MS-U14Z-T3A",
           "cas": "12:00",
           "cislo": "(5)",
-          "tymy": "TJ Sokol Vratimov - TJ Sokol F-M \"A\" LIVE",
-          "stav": "-",
-          "badge": "",
+          "tymy": "TJ Sokol Vratimov - TJ Sokol F-M \"A\"",
+          "stav": "0:2 (-23,-23)",
+          "badge": "PLAY",
           "href": "https://ezapis.cvf.cz/online/view.php?match=959897"
         },
         {
