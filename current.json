@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 07:06",
+  "updated": "2026-12-12 08:29",
   "days": [
     {
       "date": "2026-12-12",
@@ -8,9 +8,9 @@
           "skupina": "MS-U14Z-T3A",
           "cas": "09:00",
           "cislo": "(2)",
-          "tymy": "TJ Sokol Vratimov - VKB Frýdlant n. O.",
+          "tymy": "TJ Sokol Vratimov - VKB Frýdlant n. O. LIVE",
           "stav": "-",
-          "badge": "PAUSE",
+          "badge": "",
           "href": "https://ezapis.cvf.cz/online/view.php?match=959894"
         },
         {
@@ -19,7 +19,7 @@
           "cislo": "(4)",
           "tymy": "VO Slezská Orlice - TJ Sokol Vratimov",
           "stav": "-",
-          "badge": "",
+          "badge": "PAUSE",
           "href": "https://ezapis.cvf.cz/online/view.php?match=959896"
         },
         {
