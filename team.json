@@ -2109,7 +2109,7 @@
                 "matchId": 936608,
                 "matchStart": "2026-12-12T14:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "0:3 (-10,-14,-8)",
                 "round": 20,
                 "shortNote": "",
                 "withinRange": true
@@ -3047,6 +3047,56 @@
                   },
                   {
                     "column": 1,
+                    "value": "T.J. Sokol Vratimov"
+                  },
+                  {
+                    "column": 2,
+                    "value": "18"
+                  },
+                  {
+                    "column": 3,
+                    "value": "12"
+                  },
+                  {
+                    "column": 4,
+                    "value": "1"
+                  },
+                  {
+                    "column": 5,
+                    "value": "1"
+                  },
+                  {
+                    "column": 6,
+                    "value": "4"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "42:20"
+                  },
+                  {
+                    "column": 9,
+                    "value": "1422:1202"
+                  },
+                  {
+                    "column": 10,
+                    "value": "39"
+                  }
+                ],
+                "error": null,
+                "teamId": 92492
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "3."
+                  },
+                  {
+                    "column": 1,
                     "value": "Sportovní volejbalový klub Nový Jičín"
                   },
                   {
@@ -3088,56 +3138,6 @@
                 ],
                 "error": null,
                 "teamId": 94042
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "3."
-                  },
-                  {
-                    "column": 1,
-                    "value": "T.J. Sokol Vratimov"
-                  },
-                  {
-                    "column": 2,
-                    "value": "17"
-                  },
-                  {
-                    "column": 3,
-                    "value": "11"
-                  },
-                  {
-                    "column": 4,
-                    "value": "1"
-                  },
-                  {
-                    "column": 5,
-                    "value": "1"
-                  },
-                  {
-                    "column": 6,
-                    "value": "4"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "39:20"
-                  },
-                  {
-                    "column": 9,
-                    "value": "1347:1170"
-                  },
-                  {
-                    "column": 10,
-                    "value": "36"
-                  }
-                ],
-                "error": null,
-                "teamId": 92492
               },
               {
                 "cells": [
@@ -3251,7 +3251,7 @@
                   },
                   {
                     "column": 2,
-                    "value": "17"
+                    "value": "18"
                   },
                   {
                     "column": 3,
@@ -3267,7 +3267,7 @@
                   },
                   {
                     "column": 6,
-                    "value": "12"
+                    "value": "13"
                   },
                   {
                     "column": 7,
@@ -3275,11 +3275,11 @@
                   },
                   {
                     "column": 8,
-                    "value": "15:43"
+                    "value": "15:46"
                   },
                   {
                     "column": 9,
-                    "value": "1059:1308"
+                    "value": "1091:1383"
                   },
                   {
                     "column": 10,
@@ -20528,5 +20528,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-12T12:20+01:00"
+  "updated": "2026-12-12T12:28+01:00"
 }
