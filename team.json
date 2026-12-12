@@ -17120,7 +17120,7 @@
             "92498": {
               "1": "A2",
               "2": "A2",
-              "3": "A1"
+              "3": "A2"
             },
             "92916": {
               "1": "A5",
@@ -17130,7 +17130,7 @@
             "92922": {
               "1": "A1",
               "2": "A4",
-              "3": "A5"
+              "3": "A3"
             },
             "92954": {
               "1": "D4",
@@ -17140,7 +17140,7 @@
             "92958": {
               "1": "C2",
               "2": "C1",
-              "3": "B4"
+              "3": "B1"
             },
             "93102": {
               "1": "D3",
@@ -17150,7 +17150,7 @@
             "93673": {
               "1": "C1",
               "2": "B1",
-              "3": "A4"
+              "3": "A5"
             },
             "93685": {
               "1": "C4",
@@ -17165,17 +17165,17 @@
             "93693": {
               "1": "B1",
               "2": "A1",
-              "3": "A2"
+              "3": "A1"
             },
             "93856": {
               "1": "A4",
               "2": "A5",
-              "3": "B3"
+              "3": "B4"
             },
             "93857": {
               "1": "A3",
               "2": "A3",
-              "3": "A3"
+              "3": "A4"
             },
             "94046": {
               "1": "E1",
@@ -17205,7 +17205,7 @@
             "95232": {
               "1": "B2",
               "2": "B3",
-              "3": "B1"
+              "3": "B3"
             },
             "95342": {
               "1": "E4",
@@ -19871,7 +19871,7 @@
                 "matchId": 959893,
                 "matchStart": "2026-12-12T09:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "2:0 (21,11)",
                 "round": 1,
                 "shortNote": "",
                 "withinRange": true
@@ -19895,7 +19895,7 @@
                 "matchId": 959894,
                 "matchStart": "2026-12-12T09:00:00+01:00",
                 "note": "",
-                "result": "",
+                "result": "2:0 (23,19)",
                 "round": 1,
                 "shortNote": "",
                 "withinRange": true
@@ -20151,65 +20151,15 @@
                   },
                   {
                     "column": 1,
-                    "value": "TJ Sokol Vratimov"
-                  },
-                  {
-                    "column": 2,
-                    "value": "0"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "0"
-                  }
-                ],
-                "error": null,
-                "teamId": 92498
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "2."
-                  },
-                  {
-                    "column": 1,
                     "value": "Tělocvičná jednota Sokol Frýdek - Místek A"
                   },
                   {
                     "column": 2,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 3,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 4,
@@ -20229,15 +20179,15 @@
                   },
                   {
                     "column": 8,
-                    "value": "0:0"
+                    "value": "2:0"
                   },
                   {
                     "column": 9,
-                    "value": "0:0"
+                    "value": "50:32"
                   },
                   {
                     "column": 10,
-                    "value": "0"
+                    "value": "3"
                   }
                 ],
                 "error": null,
@@ -20247,19 +20197,19 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "3."
+                    "value": "2."
                   },
                   {
                     "column": 1,
-                    "value": "Tělovýchovná jednota Ostrava A"
+                    "value": "TJ Sokol Vratimov"
                   },
                   {
                     "column": 2,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 3,
-                    "value": "0"
+                    "value": "1"
                   },
                   {
                     "column": 4,
@@ -20279,11 +20229,111 @@
                   },
                   {
                     "column": 8,
-                    "value": "0:0"
+                    "value": "2:0"
                   },
                   {
                     "column": 9,
-                    "value": "0:0"
+                    "value": "50:42"
+                  },
+                  {
+                    "column": 10,
+                    "value": "3"
+                  }
+                ],
+                "error": null,
+                "teamId": 92498
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "3."
+                  },
+                  {
+                    "column": 1,
+                    "value": "Vk Beskydy Frýdlant n. O."
+                  },
+                  {
+                    "column": 2,
+                    "value": "1"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "1"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:2"
+                  },
+                  {
+                    "column": 9,
+                    "value": "42:50"
+                  },
+                  {
+                    "column": 10,
+                    "value": "0"
+                  }
+                ],
+                "error": null,
+                "teamId": 92922
+              },
+              {
+                "cells": [
+                  {
+                    "column": 0,
+                    "value": "4."
+                  },
+                  {
+                    "column": 1,
+                    "value": "Tělovýchovná jednota Ostrava A"
+                  },
+                  {
+                    "column": 2,
+                    "value": "1"
+                  },
+                  {
+                    "column": 3,
+                    "value": "0"
+                  },
+                  {
+                    "column": 4,
+                    "value": "0"
+                  },
+                  {
+                    "column": 5,
+                    "value": "0"
+                  },
+                  {
+                    "column": 6,
+                    "value": "1"
+                  },
+                  {
+                    "column": 7,
+                    "value": "0"
+                  },
+                  {
+                    "column": 8,
+                    "value": "0:2"
+                  },
+                  {
+                    "column": 9,
+                    "value": "32:50"
                   },
                   {
                     "column": 10,
@@ -20297,7 +20347,7 @@
                 "cells": [
                   {
                     "column": 0,
-                    "value": "4."
+                    "value": "5."
                   },
                   {
                     "column": 1,
@@ -20342,56 +20392,6 @@
                 ],
                 "error": null,
                 "teamId": 93673
-              },
-              {
-                "cells": [
-                  {
-                    "column": 0,
-                    "value": "5."
-                  },
-                  {
-                    "column": 1,
-                    "value": "Vk Beskydy Frýdlant n. O."
-                  },
-                  {
-                    "column": 2,
-                    "value": "0"
-                  },
-                  {
-                    "column": 3,
-                    "value": "0"
-                  },
-                  {
-                    "column": 4,
-                    "value": "0"
-                  },
-                  {
-                    "column": 5,
-                    "value": "0"
-                  },
-                  {
-                    "column": 6,
-                    "value": "0"
-                  },
-                  {
-                    "column": 7,
-                    "value": "0"
-                  },
-                  {
-                    "column": 8,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 9,
-                    "value": "0:0"
-                  },
-                  {
-                    "column": 10,
-                    "value": "0"
-                  }
-                ],
-                "error": null,
-                "teamId": 92922
               }
             ]
           },
@@ -20528,5 +20528,5 @@
     "start": null,
     "total": 6
   },
-  "updated": "2026-12-12T09:45+01:00"
+  "updated": "2026-12-12T09:54+01:00"
 }
