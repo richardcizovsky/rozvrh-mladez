@@ -262,6 +262,7 @@ jako pull request. Na web se aktualita dostane jen po mergi PR správcem.
 - aktualita = `sokol/aktuality/RRRR-MM-DD-nazev.json` (pole `nadpis`, `datum`, `autor`, `perex`, `obrazek`, `text` v Markdownu),
   obrázky v `sokol/img/aktuality/`; bez perexu se v seznamu zobrazí celý text
 - po pushi do `main` workflow `aktuality.yml` spustí `scripts/build_aktuality.py` a commitne `sokol/aktuality.json`
+  a smaže obrázky v `sokol/img/aktuality/`, na které už žádná aktualita neodkazuje (Decap je při smazání nechává)
 - workflow `aktuality-autori.yml` zavře PR s aktualitou od autora, který není v `.github/aktuality-autori.txt`
   (správce a collaborators jsou povoleni vždy), a povoleným autorům přidá komentář s odkazem na náhled.
   Běží přes `pull_request_target`, který GitHub na veřejných repech ve výchozím stavu blokuje

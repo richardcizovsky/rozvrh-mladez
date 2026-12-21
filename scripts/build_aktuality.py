@@ -3,6 +3,8 @@
 
 Jednotlivé aktuality vytváří editor (Decap CMS, /admin/). Tento skript spouští
 workflow .github/workflows/aktuality.yml po každé změně ve složce sokol/aktuality/.
+Zároveň smaže obrázky v sokol/img/aktuality/, na které už žádná aktualita
+neodkazuje (Decap je při smazání aktuality nechává v repu).
 Bez externích závislostí.
 """
 import json
@@ -13,10 +15,24 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "sokol" / "aktuality"
 OUT = ROOT / "sokol" / "aktuality.json"
+IMG = ROOT / "sokol" / "img" / "aktuality"
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 
 
+def smazat_osirele_obrazky():
+    """Smaže obrázky, jejichž název se nevyskytuje v žádném souboru aktuality."""
+    soubory = list(SRC.glob("*.json"))
+    if not soubory or not IMG.is_dir():
+        return
+    texty = "\n".join(f.read_text(encoding="utf-8", errors="replace") for f in soubory)
+    for obr in sorted(IMG.iterdir()):
+        if obr.is_file() and not obr.name.startswith(".") and f"/{obr.name}" not in texty:
+            obr.unlink()
+            print(f"Smazán nepoužívaný obrázek {obr.relative_to(ROOT)}")
+
+
 def main():
+    smazat_osirele_obrazky()
     aktuality = []
     for f in sorted(SRC.glob("*.json")):
         if not ID_RE.match(f.stem):
