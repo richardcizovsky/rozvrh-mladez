@@ -1,15 +1,6 @@
 {
   "aktuality": [
     {
-      "id": "2026-12-21-test-sokol-vratimov",
-      "nadpis": "Test Sokol Vratimov",
-      "datum": "2026-12-21",
-      "autor": "Rico",
-      "perex": "sdsdds",
-      "obrazek": "/sokol/img/aktuality/winter.png",
-      "text": "sdsdsfsdffs\n\n[www.sokolvratimov.cz](www.sokolvratimov.cz)"
-    },
-    {
       "id": "2026-11-23-certikiada-v-patek-4-12-2026-od-17-hodin",
       "nadpis": "Fotky z ČERTIKIÁDY již na rajčeti",
       "datum": "2026-11-23",
